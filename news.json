@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-11-28T11:13:28.729936+00:00",
+  "generated_at": "2026-11-28T19:24:43.221259+00:00",
   "count": 140,
   "items": [
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-11-28T17:46:47+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-11-28T17:45:40+00:00",
+      "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-11-28T14:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-11-28T13:54:58-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "datasette-charts 0.4a0",
       "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
@@ -363,28 +395,12 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305298275.jpg?w=594"
     },
     {
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-11-24T18:02:59+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/08/password-stealing-malware.jpg?resize=1200,800"
-    },
-    {
       "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
       "link": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
       "source": "Ars Technica AI",
       "category": "Models",
       "published": "2026-11-24T17:34:34+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-1152x648.jpg"
-    },
-    {
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-11-24T17:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/11/MuseCharm.png?w=1200"
     },
     {
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
@@ -441,14 +457,6 @@
       "category": "Models",
       "published": "2026-11-24T12:30:05+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/cairn-banner.jpg"
-    },
-    {
-      "title": "Tidal will start banning AI-generated music next month",
-      "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-11-24T12:17:09-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25319678/STK301_Tidal_01.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Searching for distant planets with Astra",
@@ -681,14 +689,6 @@
       "category": "Models",
       "published": "2026-11-20T10:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5SUtPGdssrttC7LfP1yoJ1/b6b000846ab3576c1735c29534ab20b0/combatting-adversarial-distillation-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "llm-gemini 0.38.1",
-      "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-20T03:01:57+00:00",
-      "image": "https://static.simonwillison.net/static/2026/gemini-4-xhigh-pelicans.webp"
     },
     {
       "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
