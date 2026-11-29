@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-11-28T19:24:43.221259+00:00",
+  "generated_at": "2026-11-29T01:46:47.421838+00:00",
   "count": 140,
   "items": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-11-28T20:45:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+    },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
@@ -33,6 +41,14 @@
       "category": "Business",
       "published": "2026-11-28T13:54:58-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "datasette-charts-pie 0.1a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-11-28T06:28:23+00:00",
+      "image": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png"
     },
     {
       "title": "datasette-charts 0.4a0",
@@ -387,14 +403,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/prime-air-mk30-drone-package-loading-1152x648.jpg"
     },
     {
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-11-24T18:30:42+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305298275.jpg?w=594"
-    },
-    {
       "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
       "link": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
       "source": "Ars Technica AI",
@@ -673,14 +681,6 @@
       "category": "Research",
       "published": "2026-11-20T18:15:15+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/metr2a.jpg?resize=1200,600"
-    },
-    {
-      "title": "Quoting Levent Alpöge",
-      "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-20T16:30:48+00:00",
-      "image": ""
     },
     {
       "title": "Combatting adversarial distillation",
