@@ -1,7 +1,183 @@
 {
-  "generated_at": "2026-11-30T02:21:48.600231+00:00",
-  "count": 140,
+  "generated_at": "2026-11-30T12:44:56.498378+00:00",
+  "count": 160,
   "items": [
+    {
+      "title": "Edge AI in wonderland",
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-11-30T11:16:32+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg"
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-11-30T10:00:00+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600"
+    },
+    {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "link": "https://arxiv.org/abs/2611.35062",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "link": "https://arxiv.org/abs/2611.35069",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "link": "https://arxiv.org/abs/2611.35150",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "link": "https://arxiv.org/abs/2611.35156",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "link": "https://arxiv.org/abs/2611.35158",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+      "link": "https://arxiv.org/abs/2611.35160",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "link": "https://arxiv.org/abs/2611.35183",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "link": "https://arxiv.org/abs/2611.35187",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+      "link": "https://arxiv.org/abs/2611.35233",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+      "link": "https://arxiv.org/abs/2611.35247",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+      "link": "https://arxiv.org/abs/2611.35273",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Prompt Optimization Makes Reward Hacking Legible",
+      "link": "https://arxiv.org/abs/2611.35282",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "StrikeTwice: Reusable Graph Representations for Path Prediction",
+      "link": "https://arxiv.org/abs/2611.35308",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
+      "link": "https://arxiv.org/abs/2611.35311",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+      "link": "https://arxiv.org/abs/2611.35363",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+      "link": "https://arxiv.org/abs/2611.35373",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Statistical Guarantees for Probabilistic Circuit Parameter Learning",
+      "link": "https://arxiv.org/abs/2611.35434",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Noise-Enabled Event-Domain Computing for Memristive Neural Hardware",
+      "link": "https://arxiv.org/abs/2611.35442",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+      "link": "https://arxiv.org/abs/2611.35443",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "TASTE: Time-Aware Sequential Evidence Selection with Adaptive Stopping for Time-Sensitive Question Answering",
+      "link": "https://arxiv.org/abs/2611.35454",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -971,14 +1147,6 @@
       "image": "https://huggingface.co/blog/assets/openrouter/thumbnail.jpg"
     },
     {
-      "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-      "link": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-11-12T20:16:24+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/foster-huang2a.jpg?resize=1200,600"
-    },
-    {
       "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
       "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
       "source": "Hugging Face",
@@ -1065,14 +1233,6 @@
       "category": "Models",
       "published": "2026-11-10T13:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
-      "link": "https://huggingface.co/blog/hub-gcp-marketplace",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-11-10T00:00:00+00:00",
-      "image": "https://huggingface.co/blog/assets/hub-gcp-marketplace/thumbnail.jpg"
     },
     {
       "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
