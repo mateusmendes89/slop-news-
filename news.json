@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-04T03:46:49.914735+00:00",
+  "generated_at": "2026-12-04T14:10:05.140801+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-04T13:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-04T08:57:34-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-04T07:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "link": "https://arxiv.org/abs/2612.04372",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "link": "https://arxiv.org/abs/2612.04420",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "link": "https://arxiv.org/abs/2612.04441",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "link": "https://arxiv.org/abs/2612.04464",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "link": "https://arxiv.org/abs/2612.04470",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+      "link": "https://arxiv.org/abs/2612.04538",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Intelligence as a Resource",
+      "link": "https://arxiv.org/abs/2612.04545",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "link": "https://arxiv.org/abs/2612.04571",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+      "link": "https://arxiv.org/abs/2612.04583",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+      "link": "https://arxiv.org/abs/2612.04590",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+      "link": "https://arxiv.org/abs/2612.04593",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "A Game-Integrated On-Device Gaming Assistant",
+      "link": "https://arxiv.org/abs/2612.04595",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "link": "https://arxiv.org/abs/2612.04598",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+      "link": "https://arxiv.org/abs/2612.04639",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+      "link": "https://arxiv.org/abs/2612.04688",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+      "link": "https://arxiv.org/abs/2612.04775",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
+      "link": "https://arxiv.org/abs/2612.04779",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "link": "https://arxiv.org/abs/2612.04820",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+      "link": "https://arxiv.org/abs/2612.04824",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "link": "https://arxiv.org/abs/2612.04831",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-04T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
     {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
@@ -259,28 +443,12 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-03T10:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "link": "https://openai.com/business/customer-stories/pillsbury",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-03T08:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-03T05:28:30-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Quoting Matthew Prince",
@@ -297,166 +465,6 @@
       "category": "Tools",
       "published": "2026-12-03T05:01:31+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif"
-    },
-    {
-      "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-      "link": "https://arxiv.org/abs/2612.02471",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "A possible path towards intelligence",
-      "link": "https://arxiv.org/abs/2612.02533",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Language models as blind estimators of real-world health data",
-      "link": "https://arxiv.org/abs/2612.02538",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
-      "link": "https://arxiv.org/abs/2612.02543",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Multimodal AI Detection In Two Words",
-      "link": "https://arxiv.org/abs/2612.02621",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Detecting Abliteration as a Projection of the Base Weights",
-      "link": "https://arxiv.org/abs/2612.02704",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
-      "link": "https://arxiv.org/abs/2612.02712",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-      "link": "https://arxiv.org/abs/2612.02720",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
-      "link": "https://arxiv.org/abs/2612.02741",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
-      "link": "https://arxiv.org/abs/2612.02743",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-      "link": "https://arxiv.org/abs/2612.02758",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
-      "link": "https://arxiv.org/abs/2612.02770",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization",
-      "link": "https://arxiv.org/abs/2612.02810",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Too Many Digits? A Test of False Precision in Language-Model Calculations",
-      "link": "https://arxiv.org/abs/2612.02818",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
-      "link": "https://arxiv.org/abs/2612.02822",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
-      "link": "https://arxiv.org/abs/2612.02844",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
-      "link": "https://arxiv.org/abs/2612.02850",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
-      "link": "https://arxiv.org/abs/2612.02851",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier",
-      "link": "https://arxiv.org/abs/2612.02860",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Layer duplication and redundancy in Bielik models on Polish benchmarks: 4.5B, 7B and 11B",
-      "link": "https://arxiv.org/abs/2612.02900",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-03T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -569,14 +577,6 @@
       "category": "Business",
       "published": "2026-12-02T14:00:00+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
-    },
-    {
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-02T13:01:50+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800"
     },
     {
       "title": "Joint statement on transition to post-quantum cryptography",
