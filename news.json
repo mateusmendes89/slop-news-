@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-04T14:10:05.140801+00:00",
+  "generated_at": "2026-12-04T22:16:30.444390+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-04T22:07:35+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-04T21:02:42+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800"
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-04T20:37:49+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-04T19:48:39+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-04T18:52:15+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
+    },
+    {
+      "title": "November sponsors-only newsletter",
+      "link": "https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-04T18:48:52+00:00",
+      "image": ""
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-04T16:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-04T15:30:06+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-04T13:45:03-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "The biggest obstacle to runaway AI is paying for compute",
       "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
@@ -435,14 +507,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-03T10:16:24-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
       "link": "https://openai.com/business/customer-stories/pillsbury",
       "source": "OpenAI",
@@ -547,36 +611,12 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800"
     },
     {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-02T16:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800"
-    },
-    {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "source": "Hugging Face",
       "category": "Tools",
       "published": "2026-12-02T15:06:47+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
-    },
-    {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-02T14:35:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675"
-    },
-    {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-02T14:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
     },
     {
       "title": "Joint statement on transition to post-quantum cryptography",
@@ -955,14 +995,6 @@
       "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg"
     },
     {
-      "title": "Quoting Jack Despain Zhou",
-      "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-26T15:09:31+00:00",
-      "image": ""
-    },
-    {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "source": "Hugging Face",
@@ -1067,20 +1099,20 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-11-24T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "How iFood scales coding agents across 15,000 repositories",
       "link": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-11-24T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-11-24T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "How Intentful uses dots to make more time for growth",
@@ -1099,14 +1131,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-1024x648.jpg"
     },
     {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "link": "https://openai.com/index/introducing-shirudo",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-11-23T21:20:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "A more tailored Google Search that’s uniquely yours",
       "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "source": "Google AI",
@@ -1123,28 +1147,12 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301328096-1024x648.jpg"
     },
     {
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "link": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-11-23T12:00:00+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Asus-P16-3-1152x648.jpg"
-    },
-    {
       "title": "How to build and maintain an agentic evaluation",
       "link": "https://huggingface.co/blog/agentic-evals",
       "source": "Hugging Face",
       "category": "Tools",
       "published": "2026-11-23T00:00:00+00:00",
       "image": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png"
-    },
-    {
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-11-20T21:58:29+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/google-sign-logo-1152x648.jpg"
     },
     {
       "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
@@ -1185,14 +1193,6 @@
       "category": "Tools",
       "published": "2026-11-18T19:54:56+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png"
-    },
-    {
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-11-18T18:53:43+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png"
     },
     {
       "title": "The Gemini app is now available on lower-memory Android devices.",
