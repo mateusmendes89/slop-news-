@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-05T05:30:13.444814+00:00",
+  "generated_at": "2026-12-05T14:58:43.169493+00:00",
   "count": 140,
   "items": [
+    {
+      "title": "Quoting Lawrence Lessig",
+      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-05T06:14:18+00:00",
+      "image": ""
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -817,14 +825,6 @@
       "category": "Tools",
       "published": "2026-11-28T06:28:23+00:00",
       "image": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png"
-    },
-    {
-      "title": "datasette-charts 0.5a0",
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-28T02:50:55+00:00",
-      "image": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp"
     },
     {
       "title": "Evaluating agents entirely on the Hub",
