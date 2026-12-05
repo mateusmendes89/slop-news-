@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-04T22:16:30.444390+00:00",
-  "count": 160,
+  "generated_at": "2026-12-05T05:30:13.444814+00:00",
+  "count": 140,
   "items": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-05T01:29:08+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-05T00:14:47+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+    },
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-04T23:54:46+00:00",
+      "image": ""
+    },
+    {
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-04T23:34:10+00:00",
+      "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg"
+    },
     {
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
@@ -99,166 +131,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "link": "https://arxiv.org/abs/2612.04372",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "link": "https://arxiv.org/abs/2612.04420",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "link": "https://arxiv.org/abs/2612.04441",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "link": "https://arxiv.org/abs/2612.04464",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-      "link": "https://arxiv.org/abs/2612.04470",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
-      "link": "https://arxiv.org/abs/2612.04538",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Intelligence as a Resource",
-      "link": "https://arxiv.org/abs/2612.04545",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
-      "link": "https://arxiv.org/abs/2612.04571",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
-      "link": "https://arxiv.org/abs/2612.04583",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
-      "link": "https://arxiv.org/abs/2612.04590",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
-      "link": "https://arxiv.org/abs/2612.04593",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "A Game-Integrated On-Device Gaming Assistant",
-      "link": "https://arxiv.org/abs/2612.04595",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
-      "link": "https://arxiv.org/abs/2612.04598",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
-      "link": "https://arxiv.org/abs/2612.04639",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
-      "link": "https://arxiv.org/abs/2612.04688",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
-      "link": "https://arxiv.org/abs/2612.04775",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
-      "link": "https://arxiv.org/abs/2612.04779",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
-      "link": "https://arxiv.org/abs/2612.04820",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
-      "link": "https://arxiv.org/abs/2612.04824",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
-      "link": "https://arxiv.org/abs/2612.04831",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-04T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch AI",
@@ -273,6 +145,14 @@
       "category": "Business",
       "published": "2026-12-04T00:14:12+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-04T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -593,22 +473,6 @@
       "category": "Models",
       "published": "2026-12-02T19:21:36+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-02T17:02:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-02T16:55:23+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800"
     },
     {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -971,22 +835,6 @@
       "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png"
     },
     {
-      "title": "datasette-charts 0.4a0",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-27T23:57:17+00:00",
-      "image": "https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp"
-    },
-    {
-      "title": "datasette-mcp 0.4",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-27T00:26:17+00:00",
-      "image": ""
-    },
-    {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "link": "https://huggingface.co/blog/video-trainium3",
       "source": "Hugging Face",
@@ -1099,12 +947,12 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
+      "title": "How Intentful uses dots to make more time for growth",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-11-24T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -1113,14 +961,6 @@
       "category": "Models",
       "published": "2026-11-24T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-11-24T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
