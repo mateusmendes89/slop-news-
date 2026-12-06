@@ -1,9 +1,65 @@
 {
-  "generated_at": "2026-12-06T14:58:13.094598+00:00",
+  "generated_at": "2026-12-06T22:16:04.315397+00:00",
   "count": 140,
   "items": [
     {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-06T21:42:49+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-06T21:40:29+00:00",
+      "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg"
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-06T21:03:40+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-06T20:29:22+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-06T16:32:36+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-06T14:11:59-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-06T11:21:15-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "Simon Willison",
       "category": "Tools",
@@ -355,52 +411,12 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
     },
     {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T16:27:49+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800"
-    },
-    {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "link": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face",
       "category": "Tools",
       "published": "2026-12-03T15:55:32+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
-    },
-    {
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T15:48:02+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672"
-    },
-    {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-03T15:22:46-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T15:17:42+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777"
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T14:20:33+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -433,14 +449,6 @@
       "category": "Research",
       "published": "2026-12-03T14:00:00+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg"
-    },
-    {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-03T13:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "How we measure alignment",
@@ -825,14 +833,6 @@
       "category": "Models",
       "published": "2026-11-30T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-29T23:58:09+00:00",
-      "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
     },
     {
       "title": "Evaluating agents entirely on the Hub",
