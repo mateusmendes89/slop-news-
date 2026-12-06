@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-05T22:12:10.247937+00:00",
+  "generated_at": "2026-12-06T05:09:00.085876+00:00",
   "count": 140,
   "items": [
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-05T23:57:34+00:00",
+      "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-05T23:12:52+00:00",
+      "image": ""
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -25,6 +41,14 @@
       "category": "Tools",
       "published": "2026-12-05T18:13:53+00:00",
       "image": ""
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-05T17:46:47-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Jensen Huang does not recall",
@@ -419,14 +443,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-03T12:42:52-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "How we measure alignment",
       "link": "https://openai.com/index/how-we-measure-alignment",
       "source": "OpenAI",
@@ -817,22 +833,6 @@
       "category": "Tools",
       "published": "2026-11-29T23:58:09+00:00",
       "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
-    },
-    {
-      "title": "sqlite-utils 4.2.2",
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-29T22:28:22+00:00",
-      "image": ""
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-28T17:45:40+00:00",
-      "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
     },
     {
       "title": "Evaluating agents entirely on the Hub",
