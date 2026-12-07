@@ -1,7 +1,167 @@
 {
-  "generated_at": "2026-12-06T22:16:04.315397+00:00",
-  "count": 140,
+  "generated_at": "2026-12-07T05:34:18.992059+00:00",
+  "count": 160,
   "items": [
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "link": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "link": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "link": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "link": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "link": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "link": "https://arxiv.org/abs/2612.06351",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "link": "https://arxiv.org/abs/2612.06375",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "link": "https://arxiv.org/abs/2612.06379",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "link": "https://arxiv.org/abs/2612.06384",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "link": "https://arxiv.org/abs/2612.06385",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "link": "https://arxiv.org/abs/2612.06387",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "link": "https://arxiv.org/abs/2612.06435",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "link": "https://arxiv.org/abs/2612.06477",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "link": "https://arxiv.org/abs/2612.06494",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "link": "https://arxiv.org/abs/2612.06496",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+      "link": "https://arxiv.org/abs/2612.06546",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Foundation Modeling for Payment Intelligence",
+      "link": "https://arxiv.org/abs/2612.06555",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "link": "https://arxiv.org/abs/2612.06564",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+      "link": "https://arxiv.org/abs/2612.06650",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+      "link": "https://arxiv.org/abs/2612.06667",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-07T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
