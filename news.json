@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-07T05:34:18.992059+00:00",
+  "generated_at": "2026-12-07T18:01:48.103030+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
+      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-07T17:52:54+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-07T16:00:39+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-07T15:47:33+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+    },
+    {
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-07T14:27:44+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg"
+    },
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-07T14:09:15+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801"
+    },
+    {
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-07T14:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800"
+    },
+    {
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-07T13:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-12-07T11:21:08+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840"
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-07T07:30:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-07T05:33:18+00:00",
+      "image": ""
+    },
     {
       "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
       "link": "https://arxiv.org/abs/2612.06323",
@@ -161,6 +241,14 @@
       "category": "Research",
       "published": "2026-12-07T05:00:00+00:00",
       "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-07T00:00:00+00:00",
+      "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
     },
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -363,14 +451,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
     },
     {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-12-04T19:48:39+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "source": "TechCrunch AI",
@@ -491,22 +571,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
     },
     {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T19:59:55+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T19:52:11+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
-    },
-    {
       "title": "datasette-graphql 3.1a0",
       "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
       "source": "Simon Willison",
@@ -539,36 +603,12 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
     },
     {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-03T17:59:14-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T17:36:34+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715"
-    },
-    {
       "title": "The latest AI news we announced in November 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "source": "Google AI",
       "category": "Models",
       "published": "2026-12-03T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T16:40:08+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
     },
     {
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
@@ -875,14 +915,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
     },
     {
-      "title": "Week Progress",
-      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-11-30T19:57:27+00:00",
-      "image": "https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp"
-    },
-    {
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "source": "MIT Technology Review AI",
@@ -961,14 +993,6 @@
       "category": "Tools",
       "published": "2026-11-30T11:16:32+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg"
-    },
-    {
-      "title": "AI learns from us. How can we learn from AI?",
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-11-30T10:00:00+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600"
     },
     {
       "title": "Netomi unlocks the agentic web for the enterprise",
@@ -1123,28 +1147,12 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-11-23T21:30:44+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-1024x648.jpg"
-    },
-    {
       "title": "A more tailored Google Search that’s uniquely yours",
       "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "source": "Google AI",
       "category": "Models",
       "published": "2026-11-23T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "link": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-11-23T15:46:18+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301328096-1024x648.jpg"
     },
     {
       "title": "How to build and maintain an agentic evaluation",
@@ -1185,14 +1193,6 @@
       "category": "Models",
       "published": "2026-11-19T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-11-18T19:54:56+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png"
     },
     {
       "title": "The Gemini app is now available on lower-memory Android devices.",
