@@ -1,9 +1,233 @@
 {
-  "generated_at": "2026-12-07T18:01:48.103030+00:00",
+  "generated_at": "2026-12-08T06:56:48.860155+00:00",
   "count": 160,
   "items": [
     {
-      "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "link": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "link": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "link": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "link": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "link": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "link": "https://arxiv.org/abs/2612.06351",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "link": "https://arxiv.org/abs/2612.06375",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "link": "https://arxiv.org/abs/2612.06379",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "link": "https://arxiv.org/abs/2612.06384",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "link": "https://arxiv.org/abs/2612.06385",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "link": "https://arxiv.org/abs/2612.06387",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "link": "https://arxiv.org/abs/2612.06435",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "link": "https://arxiv.org/abs/2612.06477",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "link": "https://arxiv.org/abs/2612.06494",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "link": "https://arxiv.org/abs/2612.06496",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+      "link": "https://arxiv.org/abs/2612.06546",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Foundation Modeling for Payment Intelligence",
+      "link": "https://arxiv.org/abs/2612.06555",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "link": "https://arxiv.org/abs/2612.06564",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+      "link": "https://arxiv.org/abs/2612.06650",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+      "link": "https://arxiv.org/abs/2612.06667",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-07T23:57:32+00:00",
+      "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-07T23:21:34+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-07T21:46:56+00:00",
+      "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-07T21:23:35+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-07T20:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
+    },
+    {
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-07T19:02:43+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-12-07T18:28:21+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "category": "Models",
+      "published": "2026-12-07T18:00:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
+    },
+    {
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
       "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
       "source": "Ars Technica AI",
       "category": "Models",
@@ -19,7 +243,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
     },
     {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -43,15 +267,23 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801"
     },
     {
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
       "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
       "source": "TechCrunch AI",
       "category": "Business",
       "published": "2026-12-07T14:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800"
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800"
     },
     {
-      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-07T13:26:12-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
       "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -75,172 +307,20 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "title": "datasette-llm 0.3a0",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-07T07:03:41+00:00",
+      "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp"
+    },
+    {
       "title": "LLM UI Smells & How to Avoid Them",
       "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-07T05:33:18+00:00",
       "image": ""
-    },
-    {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "link": "https://arxiv.org/abs/2612.06323",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "link": "https://arxiv.org/abs/2612.06327",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "link": "https://arxiv.org/abs/2612.06334",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "link": "https://arxiv.org/abs/2612.06341",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "link": "https://arxiv.org/abs/2612.06345",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "link": "https://arxiv.org/abs/2612.06351",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "link": "https://arxiv.org/abs/2612.06375",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "link": "https://arxiv.org/abs/2612.06379",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
-      "link": "https://arxiv.org/abs/2612.06384",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "link": "https://arxiv.org/abs/2612.06385",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
-      "link": "https://arxiv.org/abs/2612.06387",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
-      "link": "https://arxiv.org/abs/2612.06435",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
-      "link": "https://arxiv.org/abs/2612.06477",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
-      "link": "https://arxiv.org/abs/2612.06494",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
-      "link": "https://arxiv.org/abs/2612.06496",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
-      "link": "https://arxiv.org/abs/2612.06546",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Foundation Modeling for Payment Intelligence",
-      "link": "https://arxiv.org/abs/2612.06555",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
-      "link": "https://arxiv.org/abs/2612.06564",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
-      "link": "https://arxiv.org/abs/2612.06650",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
-      "link": "https://arxiv.org/abs/2612.06667",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "Harness Adapters for All, Now!",
@@ -267,7 +347,7 @@
       "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg"
     },
     {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
       "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -515,22 +595,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-04T00:35:52+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-04T00:14:12+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
-    },
-    {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "source": "OpenAI",
@@ -555,14 +619,6 @@
       "image": "https://img.youtube.com/vi/i3dfR7xm3iI/maxresdefault.jpg"
     },
     {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-03T22:22:38+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
-    },
-    {
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
       "source": "Ars Technica AI",
@@ -585,14 +641,6 @@
       "category": "Models",
       "published": "2026-12-03T18:39:06+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg"
-    },
-    {
-      "title": "Silicon Valley, is this your king?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-03T18:15:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -803,14 +851,6 @@
       "image": ""
     },
     {
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-01T20:48:54+00:00",
-      "image": ""
-    },
-    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "source": "Ars Technica AI",
@@ -825,14 +865,6 @@
       "category": "Models",
       "published": "2026-12-01T16:30:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Quoting Josh Dunsterville",
-      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-01T16:10:18+00:00",
-      "image": ""
     },
     {
       "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
@@ -873,14 +905,6 @@
       "category": "Research",
       "published": "2026-12-01T10:25:16+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600"
-    },
-    {
-      "title": "datasette 1.0a45",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-01T00:04:32+00:00",
-      "image": "https://docs.datasette.io/en/latest/_images/many-to-many-table.webp"
     },
     {
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
@@ -977,14 +1001,6 @@
       "category": "Tools",
       "published": "2026-11-30T13:56:10+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png"
-    },
-    {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-11-30T13:00:00+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png"
     },
     {
       "title": "Edge AI in wonderland",
@@ -1123,14 +1139,6 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-11-24T12:30:05+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/cairn-banner.jpg"
-    },
-    {
       "title": "Searching for distant planets with Astra",
       "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "source": "OpenAI",
@@ -1139,12 +1147,12 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
+      "title": "How Intentful uses dots to make more time for growth",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-11-24T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "A more tailored Google Search that’s uniquely yours",
@@ -1273,14 +1281,6 @@
       "category": "Models",
       "published": "2026-11-10T13:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-      "source": "Google AI",
-      "category": "Models",
-      "published": "2026-11-05T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.max-600x600.format-webp.webp"
     }
   ]
 }
