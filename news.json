@@ -1,7 +1,247 @@
 {
-  "generated_at": "2026-12-09T08:53:20.175840+00:00",
+  "generated_at": "2026-12-09T23:49:23.639373+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI",
+      "category": "Models",
+      "published": "2026-12-09T22:30:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
+    },
+    {
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T22:26:39+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200"
+    },
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T22:19:32+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676"
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T21:48:56+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T21:17:22+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800"
+    },
+    {
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-09T21:15:28+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg"
+    },
+    {
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T20:53:13+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800"
+    },
+    {
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T20:04:30+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-09T19:14:53+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
+    },
+    {
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T19:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-09T18:19:04-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-09T18:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T17:50:19+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800"
+    },
+    {
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T17:47:47+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-09T17:04:49+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png"
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI",
+      "category": "Models",
+      "published": "2026-12-09T17:00:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T17:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800"
+    },
+    {
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T16:30:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-09T16:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T15:25:26+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/agentphone.png?resize=1200,630"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-12-09T14:54:05+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600"
+    },
+    {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T14:30:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-12-09T14:22:13+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840"
+    },
+    {
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T14:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675"
+    },
+    {
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-09T13:20:18-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-09T12:34:17-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-09T12:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874"
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-09T09:30:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-09T09:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-09T07:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "datasette 1.0a48",
       "link": "https://simonwillison.net/2026/Dec/9/datasette/",
@@ -179,6 +419,14 @@
       "image": "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp"
     },
     {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "link": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-09T00:00:00+00:00",
+      "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
+    },
+    {
       "title": "The Datasette JSON API (Datasette Advent Day 8)",
       "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
       "source": "Simon Willison",
@@ -275,28 +523,12 @@
       "image": ""
     },
     {
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T18:04:02+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733"
-    },
-    {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "link": "https://openai.com/index/vulnerability-response-with-ai",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-08T18:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T18:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675"
     },
     {
       "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
@@ -315,14 +547,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png"
     },
     {
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T17:00:38+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801"
-    },
-    {
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "source": "Google AI",
@@ -337,14 +561,6 @@
       "category": "Models",
       "published": "2026-12-08T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T17:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680"
     },
     {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -363,46 +579,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T16:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
-    },
-    {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T16:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593"
-    },
-    {
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T15:47:40+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
-    },
-    {
-      "title": "Roblox brings its AI game-creation tool Build to the US",
-      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T15:41:08+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800"
-    },
-    {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T15:01:22+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800"
-    },
-    {
       "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
       "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
       "source": "The Verge AI",
@@ -417,14 +593,6 @@
       "category": "Models",
       "published": "2026-12-08T14:30:39+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
-      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
-      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T14:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677"
     },
     {
       "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
@@ -451,44 +619,12 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-08T11:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T11:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800"
-    },
-    {
-      "title": "The Verge’s 2026 in review",
-      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-08T08:35:49-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-08T08:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-08T06:35:34-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Millennium expands access to OpenAI models and expertise",
@@ -523,36 +659,12 @@
       "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg"
     },
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-07T23:21:34+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
-    },
-    {
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-07T21:46:56+00:00",
       "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp"
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-07T21:23:35+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
-    },
-    {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-07T20:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
     },
     {
       "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
@@ -587,14 +699,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg"
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-07T15:47:33+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
-    },
-    {
       "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
       "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
       "source": "Ars Technica AI",
@@ -603,28 +707,12 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg"
     },
     {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-07T13:26:12-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published": "2026-12-07T11:21:08+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600"
-    },
-    {
-      "title": "Welcome to the age of AI paranoia",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-07T07:30:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "datasette-llm 0.3a0",
@@ -641,6 +729,14 @@
       "category": "Tools",
       "published": "2026-12-07T05:33:18+00:00",
       "image": ""
+    },
+    {
+      "title": "Datasette release notes to Markdown",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-07T02:22:36+00:00",
+      "image": "https://static.simonwillison.net/static/2026/release-notes-to-markdown.webp"
     },
     {
       "title": "Harness Adapters for All, Now!",
@@ -779,14 +875,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
     },
     {
-      "title": "datasette-graphql 3.1a0",
-      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-03T19:04:57+00:00",
-      "image": ""
-    },
-    {
       "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
       "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
       "source": "Ars Technica AI",
@@ -923,20 +1011,20 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Momentic builds software tests that adapt as products change",
-      "link": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-02T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "Bringing dots to more people in ChatGPT",
       "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-02T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-02T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -963,14 +1051,6 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-01T15:50:26+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png"
-    },
-    {
       "title": "Building the next cognitive network",
       "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "source": "MIT Technology Review AI",
@@ -993,14 +1073,6 @@
       "category": "Research",
       "published": "2026-12-01T12:00:00+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-12-01T10:25:16+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600"
     },
     {
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
@@ -1033,14 +1105,6 @@
       "category": "Models",
       "published": "2026-11-30T20:13:36+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-11-30T18:19:07+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600"
     },
     {
       "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
@@ -1099,30 +1163,6 @@
       "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg"
     },
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-11-30T08:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-11-30T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-11-30T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "Evaluating agents entirely on the Hub",
       "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
       "source": "Hugging Face",
@@ -1155,14 +1195,6 @@
       "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png"
     },
     {
-      "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-      "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-11-25T16:47:14+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia.jpg"
-    },
-    {
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "source": "Hugging Face",
@@ -1185,22 +1217,6 @@
       "category": "Models",
       "published": "2026-11-23T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "How to build and maintain an agentic evaluation",
-      "link": "https://huggingface.co/blog/agentic-evals",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-11-23T00:00:00+00:00",
-      "image": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png"
-    },
-    {
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "link": "https://huggingface.co/blog/inkling2mini",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-11-20T00:00:00+00:00",
-      "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png"
     },
     {
       "title": "Introducing Tool Retrieval in the Gemini API",
@@ -1265,22 +1281,6 @@
       "category": "Models",
       "published": "2026-11-11T16:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-      "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-      "source": "Google AI",
-      "category": "Models",
-      "published": "2026-11-11T09:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/esther_video_still.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Gemini Intelligence: New features, on more devices",
-      "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "source": "Google AI",
-      "category": "Models",
-      "published": "2026-11-10T19:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Intelligence_Signature27.max-600x600.format-webp.webp"
     }
   ]
 }
