@@ -1,7 +1,231 @@
 {
-  "generated_at": "2026-12-09T23:49:23.639373+00:00",
+  "generated_at": "2026-12-10T12:22:14.348717+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-10T09:18:08+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif"
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-10T07:35:15+00:00",
+      "image": ""
+    },
+    {
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "link": "https://arxiv.org/abs/2612.13797",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "link": "https://arxiv.org/abs/2612.13798",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "link": "https://arxiv.org/abs/2612.13814",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "link": "https://arxiv.org/abs/2612.13878",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "link": "https://arxiv.org/abs/2612.13894",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "link": "https://arxiv.org/abs/2612.13901",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "link": "https://arxiv.org/abs/2612.13924",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "link": "https://arxiv.org/abs/2612.13959",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+      "link": "https://arxiv.org/abs/2612.13965",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "link": "https://arxiv.org/abs/2612.13974",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "RubricShift: How Observing Outputs Changes Visual Generation Evaluation",
+      "link": "https://arxiv.org/abs/2612.14003",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "link": "https://arxiv.org/abs/2612.14029",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts",
+      "link": "https://arxiv.org/abs/2612.14034",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+      "link": "https://arxiv.org/abs/2612.14069",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm",
+      "link": "https://arxiv.org/abs/2612.14083",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "link": "https://arxiv.org/abs/2612.14093",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Budget-Conditioned Operator Scheduling for Language Model Program Search",
+      "link": "https://arxiv.org/abs/2612.14209",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+      "link": "https://arxiv.org/abs/2612.14219",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "CEPlace: Nonsmooth Global Placement via Collapse-Expand Alternation",
+      "link": "https://arxiv.org/abs/2612.14236",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+      "link": "https://arxiv.org/abs/2612.14237",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-10T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-10T02:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675"
+    },
+    {
+      "title": "PSF Fundraiser campaign for 2026",
+      "link": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-10T01:39:20+00:00",
+      "image": "https://static.simonwillison.net/static/2026/karaoke-snake.webp"
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-10T00:38:14+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+    },
+    {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-09T23:56:27+00:00",
+      "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg"
+    },
+    {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-09T22:58:54+00:00",
+      "image": ""
+    },
+    {
+      "title": "datasette-llama-server 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-09T22:49:53+00:00",
+      "image": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp"
+    },
     {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -187,7 +411,7 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840"
     },
     {
-      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
       "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -251,166 +475,6 @@
       "image": ""
     },
     {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "link": "https://arxiv.org/abs/2612.11759",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "link": "https://arxiv.org/abs/2612.11765",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "link": "https://arxiv.org/abs/2612.11766",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "link": "https://arxiv.org/abs/2612.11771",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "link": "https://arxiv.org/abs/2612.11820",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "link": "https://arxiv.org/abs/2612.11826",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "link": "https://arxiv.org/abs/2612.11856",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "link": "https://arxiv.org/abs/2612.11870",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
-      "link": "https://arxiv.org/abs/2612.11929",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
-      "link": "https://arxiv.org/abs/2612.11933",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Debugging Tools for Reward Misalignment",
-      "link": "https://arxiv.org/abs/2612.11961",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
-      "link": "https://arxiv.org/abs/2612.11965",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
-      "link": "https://arxiv.org/abs/2612.11970",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
-      "link": "https://arxiv.org/abs/2612.11983",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
-      "link": "https://arxiv.org/abs/2612.11986",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
-      "link": "https://arxiv.org/abs/2612.12003",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
-      "link": "https://arxiv.org/abs/2612.12011",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone",
-      "link": "https://arxiv.org/abs/2612.12016",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
-      "link": "https://arxiv.org/abs/2612.12036",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
-      "link": "https://arxiv.org/abs/2612.12051",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-09T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
       "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
       "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
       "source": "Simon Willison",
@@ -467,14 +531,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800"
     },
     {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T20:08:46+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
-    },
-    {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "link": "https://huggingface.co/blog/allenai/specter3",
       "source": "Hugging Face",
@@ -489,14 +545,6 @@
       "category": "Models",
       "published": "2026-12-08T19:53:50+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg"
-    },
-    {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-08T19:45:07+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
     },
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -787,44 +835,12 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Quoting Lawrence Lessig",
-      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-05T06:14:18+00:00",
-      "image": ""
-    },
-    {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-04T23:54:46+00:00",
-      "image": ""
-    },
-    {
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-04T23:34:10+00:00",
-      "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg"
-    },
-    {
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
       "source": "Ars Technica AI",
       "category": "Models",
       "published": "2026-12-04T20:37:49+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
-    },
-    {
-      "title": "November sponsors-only newsletter",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-04T18:48:52+00:00",
-      "image": ""
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -857,14 +873,6 @@
       "category": "Tools",
       "published": "2026-12-04T00:00:00+00:00",
       "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
-    },
-    {
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-03T23:59:21+00:00",
-      "image": "https://img.youtube.com/vi/i3dfR7xm3iI/maxresdefault.jpg"
     },
     {
       "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
@@ -945,14 +953,6 @@
       "category": "Models",
       "published": "2026-12-03T08:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-03T05:01:31+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif"
     },
     {
       "title": "The demand for frontier intelligence",
