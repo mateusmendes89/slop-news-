@@ -1,7 +1,143 @@
 {
-  "generated_at": "2026-12-11T07:24:57.645675+00:00",
+  "generated_at": "2026-12-12T02:02:04.135785+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-12T00:11:21+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675"
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-11T23:52:35+00:00",
+      "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-11T22:30:41+00:00",
+      "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp"
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-11T21:16:05+00:00",
+      "image": ""
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-11T20:57:05+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-11T19:00:00+00:00",
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-12-11T18:23:07+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-11T18:13:05-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-11T16:10:27+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-11T16:05:06+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024"
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-11T15:59:27+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-11T14:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-11T10:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-11T08:30:19+00:00",
+      "image": ""
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-11T08:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-11T08:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-11T07:41:20+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800"
+    },
     {
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
       "link": "https://arxiv.org/abs/2612.15599",
@@ -163,12 +299,44 @@
       "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-11T04:07:13-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch AI",
       "category": "Business",
       "published": "2026-12-11T00:55:42+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-11T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-11T00:00:00+00:00",
+      "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-11T00:00:00+00:00",
+      "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png"
     },
     {
       "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
@@ -371,28 +539,12 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-10T10:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "link": "https://huggingface.co/blog/qvac/transcribepsy2",
       "source": "Hugging Face",
       "category": "Tools",
       "published": "2026-12-10T09:18:08+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif"
-    },
-    {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-10T09:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Reconstructing molecular structures with AI",
@@ -515,36 +667,12 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
     },
     {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T21:17:22+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800"
-    },
-    {
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
       "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
       "source": "Ars Technica AI",
       "category": "Models",
       "published": "2026-12-09T21:15:28+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg"
-    },
-    {
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T20:53:13+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800"
-    },
-    {
-      "title": "AI’s Jevons paradox may be losing steam",
-      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T20:04:30+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816"
     },
     {
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -555,44 +683,12 @@
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
     },
     {
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T19:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675"
-    },
-    {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-09T18:19:04-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "link": "https://openai.com/index/violence-interventions-in-chatgpt",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-09T18:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T17:50:19+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800"
-    },
-    {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T17:47:47+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
     },
     {
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -633,30 +729,6 @@
       "category": "Research",
       "published": "2026-12-09T14:22:13+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840"
-    },
-    {
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-09T13:20:18-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-09T12:34:17-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-09T09:30:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "How much water and electricity does AI use?",
@@ -899,44 +971,12 @@
       "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp"
     },
     {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-07T05:33:18+00:00",
-      "image": ""
-    },
-    {
-      "title": "Datasette release notes to Markdown",
-      "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-07T02:22:36+00:00",
-      "image": "https://static.simonwillison.net/static/2026/release-notes-to-markdown.webp"
-    },
-    {
       "title": "Harness Adapters for All, Now!",
       "link": "https://huggingface.co/blog/harness-adapters-for-all",
       "source": "Hugging Face",
       "category": "Tools",
       "published": "2026-12-07T00:00:00+00:00",
       "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
-    },
-    {
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-06T21:40:29+00:00",
-      "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg"
-    },
-    {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-05T23:57:34+00:00",
-      "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -1099,22 +1139,6 @@
       "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-02T08:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-02T01:05:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "link": "https://huggingface.co/blog/voice-code-bench",
       "source": "Hugging Face",
@@ -1145,14 +1169,6 @@
       "category": "Research",
       "published": "2026-12-01T13:00:00+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png"
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-12-01T12:00:00+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840"
     },
     {
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
@@ -1217,22 +1233,6 @@
       "category": "Tools",
       "published": "2026-11-30T11:16:32+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg"
-    },
-    {
-      "title": "Evaluating agents entirely on the Hub",
-      "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-11-28T00:00:00+00:00",
-      "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png"
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-11-27T00:00:00+00:00",
-      "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg"
     },
     {
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
