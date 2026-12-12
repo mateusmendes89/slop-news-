@@ -1,7 +1,191 @@
 {
-  "generated_at": "2026-12-12T02:02:04.135785+00:00",
+  "generated_at": "2026-12-12T17:36:07.080335+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-12T17:27:55+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-12T12:24:57-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-12T07:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174"
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "link": "https://arxiv.org/abs/2612.15599",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "link": "https://arxiv.org/abs/2612.15625",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "link": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "link": "https://arxiv.org/abs/2612.15677",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "link": "https://arxiv.org/abs/2612.15697",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "link": "https://arxiv.org/abs/2612.15820",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "link": "https://arxiv.org/abs/2612.15841",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Personal Agent Market with Verification",
+      "link": "https://arxiv.org/abs/2612.15861",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "link": "https://arxiv.org/abs/2612.15896",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "link": "https://arxiv.org/abs/2612.15898",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "link": "https://arxiv.org/abs/2612.15908",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+      "link": "https://arxiv.org/abs/2612.15929",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+      "link": "https://arxiv.org/abs/2612.15956",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+      "link": "https://arxiv.org/abs/2612.15968",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+      "link": "https://arxiv.org/abs/2612.15994",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
+      "link": "https://arxiv.org/abs/2612.16069",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+      "link": "https://arxiv.org/abs/2612.16090",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+      "link": "https://arxiv.org/abs/2612.16098",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+      "link": "https://arxiv.org/abs/2612.16120",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+      "link": "https://arxiv.org/abs/2612.16149",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -137,166 +321,6 @@
       "category": "Business",
       "published": "2026-12-11T07:41:20+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800"
-    },
-    {
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "link": "https://arxiv.org/abs/2612.15599",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "link": "https://arxiv.org/abs/2612.15625",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "link": "https://arxiv.org/abs/2612.15631",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "link": "https://arxiv.org/abs/2612.15677",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "link": "https://arxiv.org/abs/2612.15697",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "link": "https://arxiv.org/abs/2612.15820",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-      "link": "https://arxiv.org/abs/2612.15841",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Personal Agent Market with Verification",
-      "link": "https://arxiv.org/abs/2612.15861",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-      "link": "https://arxiv.org/abs/2612.15896",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Agentic Skill Attribution via Causal Graph Discovery",
-      "link": "https://arxiv.org/abs/2612.15898",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Can Weight-Space Programming Misalign LLMs?",
-      "link": "https://arxiv.org/abs/2612.15908",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
-      "link": "https://arxiv.org/abs/2612.15929",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
-      "link": "https://arxiv.org/abs/2612.15956",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
-      "link": "https://arxiv.org/abs/2612.15968",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
-      "link": "https://arxiv.org/abs/2612.15994",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
-      "link": "https://arxiv.org/abs/2612.16069",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
-      "link": "https://arxiv.org/abs/2612.16090",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
-      "link": "https://arxiv.org/abs/2612.16098",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
-      "link": "https://arxiv.org/abs/2612.16120",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
-      "link": "https://arxiv.org/abs/2612.16149",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "After outcry, Chamberlain decides it doesn’t own your data",
@@ -499,14 +523,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800"
     },
     {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-10T14:29:32-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Honoring human rights defenders",
       "link": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI",
@@ -521,14 +537,6 @@
       "category": "Business",
       "published": "2026-12-10T13:00:00+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800"
-    },
-    {
-      "title": "Cryptography for normies",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-10T12:37:01-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Additional privacy information for Australian users",
@@ -657,14 +665,6 @@
       "category": "Business",
       "published": "2026-12-09T22:19:32+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676"
-    },
-    {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T21:48:56+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
     },
     {
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
