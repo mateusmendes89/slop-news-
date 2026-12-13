@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-12T17:36:07.080335+00:00",
-  "count": 160,
+  "generated_at": "2026-12-13T07:14:42.497676+00:00",
+  "count": 140,
   "items": [
+    {
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-12T23:54:53+00:00",
+      "image": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg"
+    },
+    {
+      "title": "datasette-auth-atproto 0.1",
+      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-12T23:35:39+00:00",
+      "image": ""
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-12T20:50:56+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-12T18:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+    },
     {
       "title": "OpenAI reportedly sees major revenue slowdown",
       "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
@@ -9,6 +41,14 @@
       "category": "Business",
       "published": "2026-12-12T17:27:55+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-12T14:13:02-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "OpenAI’s new water and power numbers are missing the big picture",
@@ -25,166 +65,6 @@
       "category": "Business",
       "published": "2026-12-12T07:00:00-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174"
-    },
-    {
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "link": "https://arxiv.org/abs/2612.15599",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "link": "https://arxiv.org/abs/2612.15625",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "link": "https://arxiv.org/abs/2612.15631",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "link": "https://arxiv.org/abs/2612.15677",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "link": "https://arxiv.org/abs/2612.15697",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "link": "https://arxiv.org/abs/2612.15820",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-      "link": "https://arxiv.org/abs/2612.15841",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Personal Agent Market with Verification",
-      "link": "https://arxiv.org/abs/2612.15861",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-      "link": "https://arxiv.org/abs/2612.15896",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Agentic Skill Attribution via Causal Graph Discovery",
-      "link": "https://arxiv.org/abs/2612.15898",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Can Weight-Space Programming Misalign LLMs?",
-      "link": "https://arxiv.org/abs/2612.15908",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
-      "link": "https://arxiv.org/abs/2612.15929",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
-      "link": "https://arxiv.org/abs/2612.15956",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
-      "link": "https://arxiv.org/abs/2612.15968",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
-      "link": "https://arxiv.org/abs/2612.15994",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit",
-      "link": "https://arxiv.org/abs/2612.16069",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
-      "link": "https://arxiv.org/abs/2612.16090",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
-      "link": "https://arxiv.org/abs/2612.16098",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
-      "link": "https://arxiv.org/abs/2612.16120",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
-      "link": "https://arxiv.org/abs/2612.16149",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-12T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -467,14 +347,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767"
     },
     {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-10T16:28:16-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "source": "Google AI",
@@ -649,22 +521,6 @@
       "category": "Models",
       "published": "2026-12-09T22:30:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
-    },
-    {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T22:26:39+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200"
-    },
-    {
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-09T22:19:32+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676"
     },
     {
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
@@ -907,14 +763,6 @@
       "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg"
     },
     {
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-07T21:46:56+00:00",
-      "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp"
-    },
-    {
       "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
       "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
       "source": "Ars Technica AI",
@@ -961,14 +809,6 @@
       "category": "Research",
       "published": "2026-12-07T11:21:08+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600"
-    },
-    {
-      "title": "datasette-llm 0.3a0",
-      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-07T07:03:41+00:00",
-      "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp"
     },
     {
       "title": "Harness Adapters for All, Now!",
