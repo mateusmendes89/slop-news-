@@ -1,7 +1,303 @@
 {
-  "generated_at": "2026-12-14T18:17:41.239800+00:00",
+  "generated_at": "2026-12-15T15:12:13.060259+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-15T15:11:14+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "category": "Models",
+      "published": "2026-12-15T15:00:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
+      "category": "Models",
+      "published": "2026-12-15T14:00:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-15T14:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900"
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-15T12:41:58+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800"
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-15T12:24:20+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024"
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-15T12:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800"
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-12-15T08:24:23+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
+    },
+    {
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-15T07:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-15T06:30:59-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-15T06:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "link": "https://arxiv.org/abs/2612.19048",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "link": "https://arxiv.org/abs/2612.19057",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "link": "https://arxiv.org/abs/2612.19067",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "link": "https://arxiv.org/abs/2612.19157",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "link": "https://arxiv.org/abs/2612.19200",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "link": "https://arxiv.org/abs/2612.19215",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "link": "https://arxiv.org/abs/2612.19228",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "link": "https://arxiv.org/abs/2612.19234",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "link": "https://arxiv.org/abs/2612.19275",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "link": "https://arxiv.org/abs/2612.19276",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+      "link": "https://arxiv.org/abs/2612.19277",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "link": "https://arxiv.org/abs/2612.19294",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+      "link": "https://arxiv.org/abs/2612.19310",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Automating Auditing Games of Sandbagging",
+      "link": "https://arxiv.org/abs/2612.19345",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+      "link": "https://arxiv.org/abs/2612.19368",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+      "link": "https://arxiv.org/abs/2612.19399",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+      "link": "https://arxiv.org/abs/2612.19407",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+      "link": "https://arxiv.org/abs/2612.19411",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+      "link": "https://arxiv.org/abs/2612.19412",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+      "link": "https://arxiv.org/abs/2612.19414",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-15T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-15T00:46:47+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
+    },
+    {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-14T23:52:55+00:00",
+      "image": "https://img.youtube.com/vi/Dp9qQLwf_u8/maxresdefault.jpg"
+    },
+    {
+      "title": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-14T23:01:10+00:00",
+      "image": ""
+    },
+    {
+      "title": "sqlite-utils 4.4",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-14T22:41:58+00:00",
+      "image": ""
+    },
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-14T21:49:44+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-14T20:41:52+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024"
+    },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
@@ -9,6 +305,46 @@
       "category": "Models",
       "published": "2026-12-14T20:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-14T19:38:11+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-14T19:32:28+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800"
+    },
+    {
+      "title": "We might be easier to clone than we think",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-12-14T18:07:49+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600"
+    },
+    {
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-14T18:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-14T18:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "The free Gemini Agent begins rolling out in Gemini app today",
@@ -19,12 +355,36 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg"
     },
     {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-14T17:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450"
+    },
+    {
       "title": "Google’s new Gemini agent takes on Muse and Instinct",
       "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
       "source": "TechCrunch AI",
       "category": "Business",
       "published": "2026-12-14T17:00:00+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672"
+    },
+    {
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-14T14:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-14T13:32:19-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Apple is delaying Siri Recap and Live Rewind",
@@ -59,6 +419,14 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-14T12:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill"
+    },
+    {
       "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
       "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
       "source": "The Verge AI",
@@ -83,164 +451,28 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
     },
     {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "link": "https://arxiv.org/abs/2612.17398",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+      "title": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-14T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "link": "https://arxiv.org/abs/2612.17405",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-14T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "link": "https://arxiv.org/abs/2612.17422",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "link": "https://arxiv.org/abs/2612.17425",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "link": "https://arxiv.org/abs/2612.17446",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "link": "https://arxiv.org/abs/2612.17451",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "link": "https://arxiv.org/abs/2612.17452",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "link": "https://arxiv.org/abs/2612.17453",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "When Should Agents Build Reusable Tools?",
-      "link": "https://arxiv.org/abs/2612.17463",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-      "link": "https://arxiv.org/abs/2612.17495",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
-      "link": "https://arxiv.org/abs/2612.17521",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "The Agreement Trap in Human-AI Decision-Making",
-      "link": "https://arxiv.org/abs/2612.17588",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
-      "link": "https://arxiv.org/abs/2612.17594",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
-      "link": "https://arxiv.org/abs/2612.17637",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
-      "link": "https://arxiv.org/abs/2612.17669",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
-      "link": "https://arxiv.org/abs/2612.17689",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
-      "link": "https://arxiv.org/abs/2612.17732",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
-      "link": "https://arxiv.org/abs/2612.17741",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
-      "link": "https://arxiv.org/abs/2612.17751",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
-      "link": "https://arxiv.org/abs/2612.17756",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-14T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-14T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -275,8 +507,8 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
     },
     {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "source": "TechCrunch AI",
       "category": "Business",
       "published": "2026-12-13T16:00:00+00:00",
@@ -307,7 +539,7 @@
       "image": ""
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title": "Google may have paused its work with data-labeling startup Mercor",
       "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -337,22 +569,6 @@
       "category": "Business",
       "published": "2026-12-12T14:13:02-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-12T12:24:57-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-12T07:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174"
     },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -411,68 +627,12 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840"
     },
     {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-11T18:13:05-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-11T16:10:27+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-11T16:05:06+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024"
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-11T15:59:27+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
-    },
-    {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-11T14:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Unpatched critical vulnerabilities in orjson",
       "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-11T08:30:19+00:00",
       "image": ""
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-11T07:41:20+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800"
-    },
-    {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-11T00:55:42+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448"
     },
     {
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -515,22 +675,6 @@
       "image": ""
     },
     {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-10T21:20:03+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-10T21:14:59+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024"
-    },
-    {
       "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
       "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
       "source": "Ars Technica AI",
@@ -545,14 +689,6 @@
       "category": "Tools",
       "published": "2026-12-10T19:15:09+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-10T18:49:39+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800"
     },
     {
       "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
@@ -587,28 +723,12 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
     },
     {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-10T16:39:55+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767"
-    },
-    {
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "source": "Google AI",
       "category": "Models",
       "published": "2026-12-10T16:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-10T16:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675"
     },
     {
       "title": "Training the next Olmo with Google Cloud TPUs",
@@ -755,14 +875,6 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-09T17:04:49+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png"
-    },
-    {
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "source": "Google AI",
@@ -827,22 +939,6 @@
       "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg"
     },
     {
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-08T23:58:28+00:00",
-      "image": "https://img.youtube.com/vi/bCYrY5N1Rzo/maxresdefault.jpg"
-    },
-    {
-      "title": "Earshot: speech to text that stays on your device",
-      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-08T22:38:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
       "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
       "source": "Ars Technica AI",
@@ -865,14 +961,6 @@
       "category": "Models",
       "published": "2026-12-08T19:22:29+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
-    },
-    {
-      "title": "Quoting Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-08T19:17:25+00:00",
-      "image": ""
     },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -899,20 +987,20 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png"
     },
     {
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI",
-      "category": "Models",
-      "published": "2026-12-08T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
-    },
-    {
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "source": "Google AI",
       "category": "Models",
       "published": "2026-12-08T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "category": "Models",
+      "published": "2026-12-08T17:00:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
     },
     {
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -1011,14 +1099,6 @@
       "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-05T09:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
       "source": "Ars Technica AI",
@@ -1027,28 +1107,12 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
     },
     {
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-04T16:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "Ash: a leading Physical AI model built for the edge",
       "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "Hugging Face",
       "category": "Tools",
       "published": "2026-12-04T15:30:06+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-04T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -1091,14 +1155,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
     },
     {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-03T14:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "3 Gemini holiday trends — and prompts to try",
       "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "source": "Google AI",
@@ -1113,38 +1169,6 @@
       "category": "Research",
       "published": "2026-12-03T14:00:00+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png"
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-12-03T14:00:00+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg"
-    },
-    {
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-03T12:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-03T08:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-02T20:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
@@ -1177,14 +1201,6 @@
       "category": "Models",
       "published": "2026-12-01T19:17:08+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg"
-    },
-    {
-      "title": "Building the next cognitive network",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-12-01T15:00:00+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840"
     },
     {
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
@@ -1265,22 +1281,6 @@
       "category": "Models",
       "published": "2026-11-19T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI",
-      "category": "Models",
-      "published": "2026-11-18T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Put Gemini to work for you",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "source": "Google AI",
-      "category": "Models",
-      "published": "2026-11-17T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
     }
   ]
 }
