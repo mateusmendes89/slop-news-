@@ -1,7 +1,127 @@
 {
-  "generated_at": "2026-12-17T17:29:09.570509+00:00",
+  "generated_at": "2026-12-17T21:40:10.941927+00:00",
   "count": 159,
   "items": [
+    {
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-17T21:14:21+00:00",
+      "image": "https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg"
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T20:58:38+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T20:52:29+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
+    },
+    {
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T19:55:41+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T19:30:32+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-17T19:24:18+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png"
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-17T19:18:22+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T18:29:37+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T18:09:35+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T18:00:31+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T18:00:08+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-17T17:52:43+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png"
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T17:42:57+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
+    },
+    {
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-17T17:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "category": "Models",
+      "published": "2026-12-17T17:00:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
+    },
     {
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
@@ -41,6 +161,22 @@
       "category": "Models",
       "published": "2026-12-17T14:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-17T13:53:08-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-17T13:12:25-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Open models had a moment this year: Here's what you need to know about them.",
@@ -240,7 +376,7 @@
       "source": "TechCrunch AI",
       "category": "Business",
       "published": "2026-12-17T04:53:24+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2259021916.jpg?w=1024"
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yerzat_dulat-Higghsfiled-CTO-cofounder-.webp?w=1200"
     },
     {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -249,6 +385,22 @@
       "category": "Business",
       "published": "2026-12-17T01:09:22+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+    },
+    {
+      "title": "datasette-enrichments-re2 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-17T01:02:01+00:00",
+      "image": "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp"
+    },
+    {
+      "title": "re2-pyodide v1.1.20261208",
+      "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-17T00:42:42+00:00",
+      "image": ""
     },
     {
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -347,36 +499,12 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg"
     },
     {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T18:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
-    },
-    {
       "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
       "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
       "source": "Ars Technica AI",
       "category": "Models",
       "published": "2026-12-16T17:49:10+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T17:39:53+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "source": "Google AI",
-      "category": "Models",
-      "published": "2026-12-16T17:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
     },
     {
       "title": "California Brown Pelican",
@@ -393,30 +521,6 @@
       "category": "Models",
       "published": "2026-12-16T16:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T15:54:58+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882"
-    },
-    {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T15:34:04+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024"
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T14:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
     },
     {
       "title": "Bots have taken over the internet. The data confirms it",
@@ -507,28 +611,12 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-16T07:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "datasette 1.0a49",
       "link": "https://simonwillison.net/2026/Dec/16/datasette/",
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-16T05:30:37+00:00",
       "image": ""
-    },
-    {
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T03:42:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
     },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -563,22 +651,6 @@
       "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg"
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-15T23:48:41+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628"
-    },
-    {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-15T23:35:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
-    },
-    {
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
       "source": "Simon Willison",
@@ -601,14 +673,6 @@
       "category": "Tools",
       "published": "2026-12-15T22:27:05+00:00",
       "image": "https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp"
-    },
-    {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-15T21:34:10+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900"
     },
     {
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
@@ -665,14 +729,6 @@
       "category": "Models",
       "published": "2026-12-15T17:30:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Gemini’s computer use is now free on Mac",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-15T16:45:14-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Ask HN: How do I stop getting dumber",
@@ -843,20 +899,20 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-14T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "How teams across MIXI build software with Codex",
       "link": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-14T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-14T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -896,30 +952,6 @@
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-12T23:35:39+00:00",
-      "image": ""
-    },
-    {
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-11T23:52:35+00:00",
-      "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg"
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-11T22:30:41+00:00",
-      "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp"
-    },
-    {
-      "title": "datasette-graphql 3.2a0",
-      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-11T21:16:05+00:00",
       "image": ""
     },
     {
@@ -1011,14 +1043,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
     },
     {
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-10T15:05:52+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png"
-    },
-    {
       "title": "Investing in San Francisco",
       "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI",
@@ -1049,14 +1073,6 @@
       "category": "Tools",
       "published": "2026-12-10T09:18:08+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif"
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-10T08:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Phonon TTS now speaks 15 languages",
@@ -1233,22 +1249,6 @@
       "category": "Models",
       "published": "2026-12-07T17:52:54+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg"
-    },
-    {
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-12-07T14:27:44+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "link": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-07T00:00:00+00:00",
-      "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
