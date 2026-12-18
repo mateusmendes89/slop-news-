@@ -1,9 +1,193 @@
 {
-  "generated_at": "2026-12-18T03:29:37.838785+00:00",
+  "generated_at": "2026-12-18T11:50:29.923785+00:00",
   "count": 159,
   "items": [
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Quoting Hang Xu",
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-18T08:03:51+00:00",
+      "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-18T07:10:13+00:00",
+      "image": ""
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-18T05:00:13+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg"
+    },
+    {
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "link": "https://arxiv.org/abs/2612.27260",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Reliable Activation Steering under Sampling",
+      "link": "https://arxiv.org/abs/2612.27282",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "link": "https://arxiv.org/abs/2612.27320",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "link": "https://arxiv.org/abs/2612.27331",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "link": "https://arxiv.org/abs/2612.27408",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "link": "https://arxiv.org/abs/2612.27429",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "link": "https://arxiv.org/abs/2612.27533",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "acumen: optimizing package-specific agentic skills",
+      "link": "https://arxiv.org/abs/2612.27552",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "link": "https://arxiv.org/abs/2612.27557",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
+      "link": "https://arxiv.org/abs/2612.27575",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "link": "https://arxiv.org/abs/2612.27611",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+      "link": "https://arxiv.org/abs/2612.27619",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
+      "link": "https://arxiv.org/abs/2612.27668",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+      "link": "https://arxiv.org/abs/2612.27692",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Inference Scaling",
+      "link": "https://arxiv.org/abs/2612.27736",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+      "link": "https://arxiv.org/abs/2612.27764",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+      "link": "https://arxiv.org/abs/2612.27786",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+      "link": "https://arxiv.org/abs/2612.27839",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+      "link": "https://arxiv.org/abs/2612.27871",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+      "link": "https://arxiv.org/abs/2612.27884",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-18T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -25,14 +209,6 @@
       "category": "Tools",
       "published": "2026-12-18T00:27:27+00:00",
       "image": ""
-    },
-    {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-17T22:51:03+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png"
     },
     {
       "title": "UK mountains in the Grand Canyon",
@@ -195,7 +371,7 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
     },
     {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -281,166 +457,6 @@
       "category": "Business",
       "published": "2026-12-17T08:30:00-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "link": "https://arxiv.org/abs/2612.25152",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "link": "https://arxiv.org/abs/2612.25160",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "link": "https://arxiv.org/abs/2612.25177",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
-      "link": "https://arxiv.org/abs/2612.25198",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
-      "link": "https://arxiv.org/abs/2612.25217",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
-      "link": "https://arxiv.org/abs/2612.25247",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "link": "https://arxiv.org/abs/2612.25282",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
-      "link": "https://arxiv.org/abs/2612.25352",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-      "link": "https://arxiv.org/abs/2612.25357",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
-      "link": "https://arxiv.org/abs/2612.25373",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-      "link": "https://arxiv.org/abs/2612.25399",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-      "link": "https://arxiv.org/abs/2612.25402",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
-      "link": "https://arxiv.org/abs/2612.25444",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Learning Latent Specifications from Structural Peers",
-      "link": "https://arxiv.org/abs/2612.25449",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
-      "link": "https://arxiv.org/abs/2612.25463",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Can LLMs Plan Without PDDL Post-Training?",
-      "link": "https://arxiv.org/abs/2612.25471",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-      "link": "https://arxiv.org/abs/2612.25603",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Aligning scientific language-model agents at methodological decision points",
-      "link": "https://arxiv.org/abs/2612.25625",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "FEAL: The First Exam for Agentic Laboratories",
-      "link": "https://arxiv.org/abs/2612.25628",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
-      "link": "https://arxiv.org/abs/2612.25630",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-17T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
@@ -945,22 +961,6 @@
       "category": "Models",
       "published": "2026-12-14T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-13T23:45:15+00:00",
-      "image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg"
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-13T22:16:51+00:00",
-      "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
