@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-17T21:40:10.941927+00:00",
+  "generated_at": "2026-12-18T03:29:37.838785+00:00",
   "count": 159,
   "items": [
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-18T01:32:25+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-18T01:02:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
+    },
+    {
+      "title": "Quoting Gilad Edelman",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-18T00:27:27+00:00",
+      "image": ""
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-17T22:51:03+00:00",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png"
+    },
+    {
+      "title": "UK mountains in the Grand Canyon",
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-17T22:32:19+00:00",
+      "image": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-17T22:16:36+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-17T21:45:45+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg"
+    },
     {
       "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
       "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
@@ -9,6 +65,14 @@
       "category": "Tools",
       "published": "2026-12-17T21:14:21+00:00",
       "image": "https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-17T21:01:55-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Mercor acknowledges customers paused projects after security incident",
@@ -137,6 +201,14 @@
       "category": "Business",
       "published": "2026-12-17T17:00:00+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675"
+    },
+    {
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-17T16:56:23-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -467,30 +539,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
     },
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T20:40:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T20:38:07+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T19:13:34+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
-    },
-    {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
       "source": "Ars Technica AI",
@@ -595,22 +643,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-16T08:13:06-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-16T08:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "datasette 1.0a49",
       "link": "https://simonwillison.net/2026/Dec/16/datasette/",
       "source": "Simon Willison",
@@ -681,14 +713,6 @@
       "category": "Models",
       "published": "2026-12-15T18:49:20+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg"
-    },
-    {
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-15T18:00:53+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
     },
     {
       "title": "Google announces Lyria 4 music AI with more \"creative control\"",
@@ -937,22 +961,6 @@
       "category": "Tools",
       "published": "2026-12-13T22:16:51+00:00",
       "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
-    },
-    {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-12T23:54:53+00:00",
-      "image": "https://img.youtube.com/vi/f6HoRQdFVXw/maxresdefault.jpg"
-    },
-    {
-      "title": "datasette-auth-atproto 0.1",
-      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-12T23:35:39+00:00",
-      "image": ""
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -1241,14 +1249,6 @@
       "category": "Models",
       "published": "2026-12-07T18:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-12-07T17:52:54+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg"
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
