@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-18T17:12:27.950418+00:00",
+  "generated_at": "2026-12-18T21:28:53.379245+00:00",
   "count": 159,
   "items": [
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-18T20:48:26+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+    },
+    {
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-18T17:59:32+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
+    },
     {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
       "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
@@ -19,12 +35,28 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
     },
     {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "category": "Models",
+      "published": "2026-12-18T16:00:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
+    },
+    {
       "title": "OpenAI adds live video chat to ChatGPT",
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch AI",
       "category": "Business",
       "published": "2026-12-18T16:00:00+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-18T11:30:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Quoting Hang Xu",
@@ -41,6 +73,14 @@
       "category": "Business",
       "published": "2026-12-18T08:00:03-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-18T08:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -251,6 +291,14 @@
       "image": ""
     },
     {
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-18T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
+    },
+    {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "link": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "Hugging Face",
@@ -323,7 +371,7 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
     },
     {
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -347,7 +395,7 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch AI",
       "category": "Business",
@@ -585,14 +633,6 @@
       "category": "Tools",
       "published": "2026-12-16T22:17:40+00:00",
       "image": ""
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-16T22:01:11+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
     },
     {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -1011,14 +1051,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840"
     },
     {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-11T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "link": "https://huggingface.co/blog/training-swarms-part-2",
       "source": "Hugging Face",
@@ -1081,22 +1113,6 @@
       "category": "Models",
       "published": "2026-12-10T16:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-10T15:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-10T14:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -1219,14 +1235,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg"
     },
     {
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-12-08T17:14:00+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png"
-    },
-    {
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "source": "Google AI",
@@ -1265,14 +1273,6 @@
       "category": "Models",
       "published": "2026-12-03T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI",
-      "category": "Models",
-      "published": "2026-12-03T14:00:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
     }
   ]
 }
