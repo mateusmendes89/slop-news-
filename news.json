@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-19T16:21:16.958458+00:00",
+  "generated_at": "2026-12-19T20:45:49.406037+00:00",
   "count": 139,
   "items": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-19T20:43:28+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-19T20:05:57+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-19T10:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "Of course AI can’t make GTA VI",
       "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -451,14 +475,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
     },
     {
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-17T14:30:22+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790"
-    },
-    {
       "title": "What artists taught us about creative tools in 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "source": "Google AI",
@@ -491,28 +507,12 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
     },
     {
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-17T10:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "These 10 charts show what changed in AI in 2026",
       "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published": "2026-12-17T09:40:09+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
-    },
-    {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-17T04:53:24+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yerzat_dulat-Higghsfiled-CTO-cofounder-.webp?w=1200"
     },
     {
       "title": "datasette-enrichments-re2 0.2a0",
