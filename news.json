@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-19T11:18:09.492505+00:00",
+  "generated_at": "2026-12-19T16:21:16.958458+00:00",
   "count": 139,
   "items": [
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-19T09:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-19T08:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -491,14 +507,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
     },
     {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-17T08:30:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "source": "TechCrunch AI",
@@ -601,14 +609,6 @@
       "category": "Research",
       "published": "2026-12-16T14:00:00+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600"
-    },
-    {
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-16T13:30:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Modernizing enterprise infrastructure for AI",
