@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-18T21:28:53.379245+00:00",
+  "generated_at": "2026-12-19T03:24:20.153648+00:00",
   "count": 159,
   "items": [
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-18T23:43:27+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-18T22:19:44+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-18T21:59:31+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
+    },
+    {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-18T21:31:00+00:00",
+      "image": "https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg"
+    },
     {
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
@@ -11,12 +43,52 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
     },
     {
+      "title": "datasette-import-from-url 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-18T19:58:31+00:00",
+      "image": ""
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-18T19:54:46+00:00",
+      "image": ""
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-18T18:04:08-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
       "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
       "source": "Ars Technica AI",
       "category": "Models",
       "published": "2026-12-18T17:59:32+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
+    },
+    {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-18T17:37:33-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "ijson-pyodide 3.6.0.post1",
+      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-18T17:30:39+00:00",
+      "image": ""
     },
     {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -49,6 +121,14 @@
       "category": "Business",
       "published": "2026-12-18T16:00:00+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
+    },
+    {
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-18T15:33:37+00:00",
+      "image": ""
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -291,12 +371,36 @@
       "image": ""
     },
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-18T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-18T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill"
+    },
+    {
       "title": "Market beyond your means",
       "link": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-18T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-18T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -563,14 +667,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/yerzat_dulat-Higghsfiled-CTO-cofounder-.webp?w=1200"
     },
     {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-17T01:09:22+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-    },
-    {
       "title": "datasette-enrichments-re2 0.2a0",
       "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
       "source": "Simon Willison",
@@ -585,14 +681,6 @@
       "category": "Tools",
       "published": "2026-12-17T00:42:42+00:00",
       "image": ""
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-17T00:21:58+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -691,14 +779,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840"
     },
     {
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-16T13:20:59-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Making data security an advantage in the AI era",
       "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "source": "MIT Technology Review AI",
@@ -721,14 +801,6 @@
       "category": "Models",
       "published": "2026-12-16T12:15:53+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-16T11:33:19-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "datasette 1.0a49",
@@ -787,14 +859,6 @@
       "image": ""
     },
     {
-      "title": "datasette-secrets 0.3a1",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-15T22:27:05+00:00",
-      "image": "https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp"
-    },
-    {
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
       "source": "Ars Technica AI",
@@ -841,14 +905,6 @@
       "category": "Models",
       "published": "2026-12-15T17:30:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "Ask HN: How do I stop getting dumber",
-      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-15T15:58:40+00:00",
-      "image": ""
     },
     {
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -923,30 +979,6 @@
       "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
     },
     {
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-14T23:52:55+00:00",
-      "image": "https://img.youtube.com/vi/Dp9qQLwf_u8/maxresdefault.jpg"
-    },
-    {
-      "title": "Quoting Sarah Drasner",
-      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-14T23:01:10+00:00",
-      "image": ""
-    },
-    {
-      "title": "sqlite-utils 4.4",
-      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-14T22:41:58+00:00",
-      "image": ""
-    },
-    {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "OpenAI",
@@ -1017,30 +1049,6 @@
       "category": "Models",
       "published": "2026-12-14T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-14T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-14T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-11T19:00:00+00:00",
-      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
     },
     {
       "title": "Why dim software factories are the way forward",
@@ -1225,14 +1233,6 @@
       "category": "Models",
       "published": "2026-12-08T19:22:29+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
-    },
-    {
-      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-      "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-12-08T17:53:05+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg"
     },
     {
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
