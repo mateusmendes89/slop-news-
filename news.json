@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-20T11:26:58.287045+00:00",
+  "generated_at": "2026-12-20T16:36:26.381252+00:00",
   "count": 139,
   "items": [
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-20T16:10:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-20T06:59:15-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
@@ -483,14 +499,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-17T15:21:16+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
-    },
-    {
       "title": "What artists taught us about creative tools in 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "source": "Google AI",
@@ -505,14 +513,6 @@
       "category": "Business",
       "published": "2026-12-17T13:53:08-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-17T13:12:25-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Open models had a moment this year: Here's what you need to know about them.",
