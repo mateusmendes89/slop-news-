@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-20T20:57:38.882231+00:00",
+  "generated_at": "2026-12-21T00:13:03.754918+00:00",
   "count": 139,
   "items": [
+    {
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-20T22:50:17+00:00",
+      "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-20T21:48:42+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-20T21:05:06+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
+    },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -443,28 +467,12 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
     },
     {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-17T18:00:08+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675"
-    },
-    {
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "source": "Hugging Face",
       "category": "Tools",
       "published": "2026-12-17T17:52:43+00:00",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png"
-    },
-    {
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-17T17:42:57+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
     },
     {
       "title": "Global post-election report",
@@ -689,14 +697,6 @@
       "category": "Tools",
       "published": "2026-12-16T00:00:00+00:00",
       "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif"
-    },
-    {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-15T23:54:07+00:00",
-      "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg"
     },
     {
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
