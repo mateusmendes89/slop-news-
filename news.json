@@ -1,7 +1,175 @@
 {
-  "generated_at": "2026-12-21T00:13:03.754918+00:00",
-  "count": 139,
+  "generated_at": "2026-12-21T09:57:07.493079+00:00",
+  "count": 159,
   "items": [
+    {
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "link": "https://arxiv.org/abs/2612.29581",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "link": "https://arxiv.org/abs/2612.29645",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "link": "https://arxiv.org/abs/2612.29654",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "link": "https://arxiv.org/abs/2612.29685",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "link": "https://arxiv.org/abs/2612.29693",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "link": "https://arxiv.org/abs/2612.29697",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "link": "https://arxiv.org/abs/2612.29698",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "link": "https://arxiv.org/abs/2612.29743",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "link": "https://arxiv.org/abs/2612.29747",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "link": "https://arxiv.org/abs/2612.29759",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "link": "https://arxiv.org/abs/2612.29776",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "link": "https://arxiv.org/abs/2612.29781",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Cut Generation with Large Language Models and Formal Verification",
+      "link": "https://arxiv.org/abs/2612.29783",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+      "link": "https://arxiv.org/abs/2612.29805",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+      "link": "https://arxiv.org/abs/2612.29806",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks",
+      "link": "https://arxiv.org/abs/2612.29807",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
+      "link": "https://arxiv.org/abs/2612.29820",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+      "link": "https://arxiv.org/abs/2612.29821",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "link": "https://arxiv.org/abs/2612.29823",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+      "link": "https://arxiv.org/abs/2612.29840",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-21T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-21T01:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
+    },
     {
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
       "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
@@ -25,6 +193,14 @@
       "category": "Business",
       "published": "2026-12-20T21:05:06+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-20T21:03:04-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -459,14 +635,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
     },
     {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-17T18:00:31+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-    },
-    {
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "source": "Hugging Face",
@@ -513,14 +681,6 @@
       "category": "Models",
       "published": "2026-12-17T14:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-17T13:53:08-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Open models had a moment this year: Here's what you need to know about them.",
