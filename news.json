@@ -1,7 +1,239 @@
 {
-  "generated_at": "2026-12-22T09:44:31.017553+00:00",
-  "count": 139,
+  "generated_at": "2026-12-22T18:35:57.821944+00:00",
+  "count": 159,
   "items": [
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-22T17:20:26+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-22T16:41:50+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-22T15:45:15+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-22T15:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-22T13:33:18+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104"
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published": "2026-12-22T10:00:00+00:00",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-22T08:27:18-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-22T05:41:22-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "link": "https://arxiv.org/abs/2612.31364",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "link": "https://arxiv.org/abs/2612.31382",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "link": "https://arxiv.org/abs/2612.31455",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "link": "https://arxiv.org/abs/2612.31466",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "link": "https://arxiv.org/abs/2612.31511",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "link": "https://arxiv.org/abs/2612.31537",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+      "link": "https://arxiv.org/abs/2612.31555",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+      "link": "https://arxiv.org/abs/2612.31562",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+      "link": "https://arxiv.org/abs/2612.31608",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+      "link": "https://arxiv.org/abs/2612.31618",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+      "link": "https://arxiv.org/abs/2612.31632",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+      "link": "https://arxiv.org/abs/2612.31674",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
+      "link": "https://arxiv.org/abs/2612.31696",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Interactions between tree search and task simplification in planning",
+      "link": "https://arxiv.org/abs/2612.31704",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
+      "link": "https://arxiv.org/abs/2612.31742",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+      "link": "https://arxiv.org/abs/2612.31743",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering",
+      "link": "https://arxiv.org/abs/2612.31769",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Prompt Injection That Survives Recovery in LLM Agents",
+      "link": "https://arxiv.org/abs/2612.31782",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
+      "link": "https://arxiv.org/abs/2612.31799",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
+      "link": "https://arxiv.org/abs/2612.31800",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-22T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-22T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill"
+    },
     {
       "title": "Quoting Artificial Analysis",
       "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -339,60 +571,12 @@
       "image": ""
     },
     {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-19T20:43:28+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-19T20:05:57+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
-    },
-    {
       "title": "The year AI got better, and the backlash got worse",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "source": "The Verge AI",
       "category": "Business",
       "published": "2026-12-19T10:00:00-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-19T09:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-19T08:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-18T23:43:27+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-18T22:19:44+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -523,22 +707,6 @@
       "image": ""
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-18T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "link": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-18T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
@@ -553,6 +721,22 @@
       "category": "Models",
       "published": "2026-12-18T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-18T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-18T00:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -883,14 +1067,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
     },
     {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-15T08:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "AI use is accelerating. So is the gap between companies.",
       "link": "https://openai.com/index/enterprise-ai-in-2027",
       "source": "OpenAI",
@@ -979,14 +1155,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg"
     },
     {
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-12-10T17:25:57+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg"
-    },
-    {
       "title": "New updates to SynthID Detector",
       "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI",
@@ -1073,14 +1241,6 @@
       "category": "Models",
       "published": "2026-12-09T17:00:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published": "2026-12-09T14:54:05+00:00",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600"
     },
     {
       "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
