@@ -1,7 +1,175 @@
 {
-  "generated_at": "2026-12-23T00:55:46.627506+00:00",
+  "generated_at": "2026-12-23T09:26:14.902021+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "link": "https://arxiv.org/abs/2612.35591",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "link": "https://arxiv.org/abs/2612.35695",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "link": "https://arxiv.org/abs/2612.35709",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "link": "https://arxiv.org/abs/2612.35713",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "link": "https://arxiv.org/abs/2612.35728",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "link": "https://arxiv.org/abs/2612.35735",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+      "link": "https://arxiv.org/abs/2612.35740",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "link": "https://arxiv.org/abs/2612.35756",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+      "link": "https://arxiv.org/abs/2612.35766",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "link": "https://arxiv.org/abs/2612.35807",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "FlipPy: Pythonic Probabilistic Programming",
+      "link": "https://arxiv.org/abs/2612.35808",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "link": "https://arxiv.org/abs/2612.35823",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+      "link": "https://arxiv.org/abs/2612.35844",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Arrow Flow Matching for Reaction Mechanisms",
+      "link": "https://arxiv.org/abs/2612.35855",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+      "link": "https://arxiv.org/abs/2612.35870",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+      "link": "https://arxiv.org/abs/2612.35873",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching",
+      "link": "https://arxiv.org/abs/2612.35874",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+      "link": "https://arxiv.org/abs/2612.35887",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Seeing Beyond the Target: Guiding Multimodal Lifelong Navigation with Visual Context",
+      "link": "https://arxiv.org/abs/2612.35901",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+      "link": "https://arxiv.org/abs/2612.35957",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-22T23:58:27+00:00",
+      "image": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg"
+    },
     {
       "title": "datasette-export-database 0.3a3",
       "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -137,166 +305,6 @@
       "category": "Business",
       "published": "2026-12-22T05:41:22-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "link": "https://arxiv.org/abs/2612.31364",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "link": "https://arxiv.org/abs/2612.31382",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "link": "https://arxiv.org/abs/2612.31455",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "link": "https://arxiv.org/abs/2612.31466",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "link": "https://arxiv.org/abs/2612.31511",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "link": "https://arxiv.org/abs/2612.31537",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
-      "link": "https://arxiv.org/abs/2612.31555",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-      "link": "https://arxiv.org/abs/2612.31562",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-      "link": "https://arxiv.org/abs/2612.31608",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
-      "link": "https://arxiv.org/abs/2612.31618",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
-      "link": "https://arxiv.org/abs/2612.31632",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
-      "link": "https://arxiv.org/abs/2612.31674",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
-      "link": "https://arxiv.org/abs/2612.31696",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Interactions between tree search and task simplification in planning",
-      "link": "https://arxiv.org/abs/2612.31704",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
-      "link": "https://arxiv.org/abs/2612.31742",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
-      "link": "https://arxiv.org/abs/2612.31743",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering",
-      "link": "https://arxiv.org/abs/2612.31769",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Prompt Injection That Survives Recovery in LLM Agents",
-      "link": "https://arxiv.org/abs/2612.31782",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
-      "link": "https://arxiv.org/abs/2612.31799",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
-      "link": "https://arxiv.org/abs/2612.31800",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -809,14 +817,6 @@
       "category": "Models",
       "published": "2026-12-17T21:45:45+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg"
-    },
-    {
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-17T21:14:21+00:00",
-      "image": "https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg"
     },
     {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
