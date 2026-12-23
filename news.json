@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-22T18:35:57.821944+00:00",
-  "count": 159,
+  "generated_at": "2026-12-23T00:55:46.627506+00:00",
+  "count": 160,
   "items": [
+    {
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-22T23:57:20+00:00",
+      "image": ""
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-22T23:53:09+00:00",
+      "image": ""
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-22T23:49:26+00:00",
+      "image": ""
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-22T21:13:30+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-22T20:43:51+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-22T19:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-22T17:54:35-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
       "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
@@ -35,12 +91,28 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800"
     },
     {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-22T14:43:10-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "source": "TechCrunch AI",
       "category": "Business",
       "published": "2026-12-22T13:33:18+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "category": "Models",
+      "published": "2026-12-22T12:00:00+00:00",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "AI in science: 5 existential questions, answered",
@@ -475,6 +547,14 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill"
     },
     {
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-21T04:55:00+00:00",
+      "image": ""
+    },
+    {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "source": "TechCrunch AI",
@@ -531,30 +611,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-20T17:26:34+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597"
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-20T16:10:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-20T06:59:15-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
       "source": "Simon Willison",
@@ -569,14 +625,6 @@
       "category": "Tools",
       "published": "2026-12-19T21:53:24+00:00",
       "image": ""
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-19T10:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -707,12 +755,12 @@
       "image": ""
     },
     {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-18T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Market beyond your means",
@@ -723,12 +771,12 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-18T00:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -843,22 +891,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
     },
     {
-      "title": "datasette-enrichments-re2 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-17T01:02:01+00:00",
-      "image": "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp"
-    },
-    {
-      "title": "re2-pyodide v1.1.20261208",
-      "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-17T00:42:42+00:00",
-      "image": ""
-    },
-    {
       "title": "PerfectTed is making AI everyone’s advantage",
       "link": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI",
@@ -881,14 +913,6 @@
       "category": "Tools",
       "published": "2026-12-17T00:00:00+00:00",
       "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png"
-    },
-    {
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-16T23:54:15+00:00",
-      "image": "https://img.youtube.com/vi/WpLscCvXOCg/maxresdefault.jpg"
     },
     {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -995,14 +1019,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
     },
     {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-15T18:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill"
-    },
-    {
       "title": "Dynamic Weird Machine Programming",
       "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
@@ -1065,14 +1081,6 @@
       "category": "Research",
       "published": "2026-12-15T08:24:23+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "category": "Models",
-      "published": "2026-12-15T06:00:00+00:00",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill"
     },
     {
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
