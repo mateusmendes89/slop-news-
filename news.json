@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-23T18:30:36.257404+00:00",
+  "generated_at": "2026-12-24T01:02:47.584567+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-23T23:55:15+00:00",
+      "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-23T22:19:38+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-23T18:51:10+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+    },
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2026-12-23T18:30:32+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
+    },
     {
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
       "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
@@ -627,14 +659,6 @@
       "image": ""
     },
     {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-21T01:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
-    },
-    {
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI",
@@ -657,14 +681,6 @@
       "category": "Tools",
       "published": "2026-12-20T22:50:17+00:00",
       "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg"
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-20T21:48:42+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
     },
     {
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -800,14 +816,6 @@
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-18T07:10:13+00:00",
-      "image": ""
-    },
-    {
-      "title": "Quoting Gilad Edelman",
-      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-18T00:27:27+00:00",
       "image": ""
     },
     {
@@ -1137,14 +1145,6 @@
       "category": "Research",
       "published": "2026-12-14T18:07:49+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600"
-    },
-    {
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-12-14T17:00:04+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg"
     },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
