@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-25T09:44:20.392090+00:00",
+  "generated_at": "2026-12-25T18:10:17.342706+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Pelican brass band Christmas carols",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-25T15:45:33+00:00",
+      "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-25T11:31:54+00:00",
+      "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-25T07:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "link": "https://arxiv.org/abs/2612.39780",
@@ -361,14 +385,6 @@
       "category": "Business",
       "published": "2026-12-23T07:00:00-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "This $99 phone has a vibe-codable OS",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-23T05:39:56-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Animating worlds",
@@ -795,28 +811,12 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
     },
     {
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-18T15:33:37+00:00",
-      "image": ""
-    },
-    {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "source": "OpenAI",
       "category": "Models",
       "published": "2026-12-18T11:30:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Quoting Hang Xu",
-      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-18T08:03:51+00:00",
-      "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
