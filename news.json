@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-24T18:08:50.989800+00:00",
+  "generated_at": "2026-12-25T00:59:24.887462+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-24T22:58:15+00:00",
+      "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-24T22:32:42+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
+    },
     {
       "title": "Why tech made us feel insane this year",
       "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -619,14 +635,6 @@
       "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
     },
     {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-21T17:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650"
-    },
-    {
       "title": "70 of our most helpful tips and prompts of 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "source": "Google AI",
@@ -825,14 +833,6 @@
       "category": "Models",
       "published": "2026-12-18T08:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "llm-openai-via-codex 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-18T07:10:13+00:00",
-      "image": ""
     },
     {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
