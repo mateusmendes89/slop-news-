@@ -1,7 +1,167 @@
 {
-  "generated_at": "2026-12-25T00:59:24.887462+00:00",
+  "generated_at": "2026-12-25T09:44:20.392090+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "link": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Safe Automated Research",
+      "link": "https://arxiv.org/abs/2612.39815",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "link": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "link": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "link": "https://arxiv.org/abs/2612.39836",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "link": "https://arxiv.org/abs/2612.39837",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "link": "https://arxiv.org/abs/2612.39856",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "link": "https://arxiv.org/abs/2612.39857",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "link": "https://arxiv.org/abs/2612.39907",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "link": "https://arxiv.org/abs/2612.39937",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "link": "https://arxiv.org/abs/2612.39938",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Inference-Time Attention Manipulation",
+      "link": "https://arxiv.org/abs/2612.39943",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+      "link": "https://arxiv.org/abs/2612.40053",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "link": "https://arxiv.org/abs/2612.40074",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "link": "https://arxiv.org/abs/2612.40075",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+      "link": "https://arxiv.org/abs/2612.40123",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Agentic AI in Project Management",
+      "link": "https://arxiv.org/abs/2612.40131",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+      "link": "https://arxiv.org/abs/2612.40152",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+      "link": "https://arxiv.org/abs/2612.40172",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+      "link": "https://arxiv.org/abs/2612.40230",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
     {
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
       "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
@@ -73,166 +233,6 @@
       "category": "Business",
       "published": "2026-12-24T05:50:37-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "(Why) Are AI Models Dishonest?",
-      "link": "https://arxiv.org/abs/2612.37768",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "link": "https://arxiv.org/abs/2612.37838",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "link": "https://arxiv.org/abs/2612.37840",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "link": "https://arxiv.org/abs/2612.37875",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Rethinking Abstraction in AI",
-      "link": "https://arxiv.org/abs/2612.37879",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "link": "https://arxiv.org/abs/2612.37882",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-      "link": "https://arxiv.org/abs/2612.37899",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Reveal Policies in Diffusion Language Models",
-      "link": "https://arxiv.org/abs/2612.37904",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "link": "https://arxiv.org/abs/2612.37911",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
-      "link": "https://arxiv.org/abs/2612.37956",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
-      "link": "https://arxiv.org/abs/2612.37982",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
-      "link": "https://arxiv.org/abs/2612.38007",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Small Language Models as Autonomous Operational Agents",
-      "link": "https://arxiv.org/abs/2612.38017",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
-      "link": "https://arxiv.org/abs/2612.38033",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
-      "link": "https://arxiv.org/abs/2612.38043",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Pseudonymized entity resolution with large language models",
-      "link": "https://arxiv.org/abs/2612.38044",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
-      "link": "https://arxiv.org/abs/2612.38051",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
-      "link": "https://arxiv.org/abs/2612.38052",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
-      "link": "https://arxiv.org/abs/2612.38062",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
-      "link": "https://arxiv.org/abs/2612.38067",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "Datasette Edit (Datasette Advent Day 23)",
