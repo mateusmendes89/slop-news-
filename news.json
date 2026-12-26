@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:17:13.689175+00:00",
+  "generated_at": "2026-12-26T17:12:23.606098+00:00",
   "count": 140,
   "items": [
     {
@@ -33,6 +33,14 @@
       "category": "Tools",
       "published": "2026-12-25T11:31:54+00:00",
       "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg"
+    },
+    {
+      "title": "datasette-sparklines 0.1",
+      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-25T08:57:27+00:00",
+      "image": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp"
     },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -608,14 +616,6 @@
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-18T19:58:31+00:00",
-      "image": ""
-    },
-    {
-      "title": "datasette-open-data-search 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-18T19:54:46+00:00",
       "image": ""
     },
     {
