@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-25T18:10:17.342706+00:00",
+  "generated_at": "2026-12-26T00:47:00.454397+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-25T23:25:29+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+    },
     {
       "title": "Pelican brass band Christmas carols",
       "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
@@ -633,14 +641,6 @@
       "category": "Business",
       "published": "2026-12-21T18:05:35+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957"
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-21T17:42:29+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602"
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
