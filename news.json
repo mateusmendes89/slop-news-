@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-26T00:47:00.454397+00:00",
-  "count": 160,
+  "generated_at": "2026-12-26T09:17:13.689175+00:00",
+  "count": 140,
   "items": [
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-26T05:10:47+00:00",
+      "image": ""
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -33,166 +41,6 @@
       "category": "Business",
       "published": "2026-12-25T07:00:00-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "link": "https://arxiv.org/abs/2612.39780",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Safe Automated Research",
-      "link": "https://arxiv.org/abs/2612.39815",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "link": "https://arxiv.org/abs/2612.39824",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "link": "https://arxiv.org/abs/2612.39826",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "link": "https://arxiv.org/abs/2612.39836",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "link": "https://arxiv.org/abs/2612.39837",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-      "link": "https://arxiv.org/abs/2612.39856",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-      "link": "https://arxiv.org/abs/2612.39857",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-      "link": "https://arxiv.org/abs/2612.39907",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-      "link": "https://arxiv.org/abs/2612.39937",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
-      "link": "https://arxiv.org/abs/2612.39938",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Inference-Time Attention Manipulation",
-      "link": "https://arxiv.org/abs/2612.39943",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
-      "link": "https://arxiv.org/abs/2612.40053",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-      "link": "https://arxiv.org/abs/2612.40074",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
-      "link": "https://arxiv.org/abs/2612.40075",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
-      "link": "https://arxiv.org/abs/2612.40123",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Agentic AI in Project Management",
-      "link": "https://arxiv.org/abs/2612.40131",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
-      "link": "https://arxiv.org/abs/2612.40152",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
-      "link": "https://arxiv.org/abs/2612.40172",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
-      "link": "https://arxiv.org/abs/2612.40230",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -777,14 +625,6 @@
       "category": "Models",
       "published": "2026-12-18T17:59:32+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
-    },
-    {
-      "title": "ijson-pyodide 3.6.0.post1",
-      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-18T17:30:39+00:00",
-      "image": ""
     },
     {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
