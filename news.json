@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-27T12:27:22.153522+00:00",
+  "generated_at": "2026-12-27T19:21:09.965241+00:00",
   "count": 140,
   "items": [
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-27T17:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-27T12:25:25+00:00",
+      "image": ""
+    },
     {
       "title": "Endings and Beginnings",
       "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -491,14 +507,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698"
     },
     {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-21T19:30:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
-    },
-    {
       "title": "Why biologists sense an AI reckoning ahead",
       "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "source": "MIT Technology Review AI",
@@ -601,14 +609,6 @@
       "category": "Tools",
       "published": "2026-12-19T23:56:01+00:00",
       "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg"
-    },
-    {
-      "title": "Quoting Maciej Cegłowski",
-      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-19T21:53:24+00:00",
-      "image": ""
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
