@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-27T03:43:58.075135+00:00",
+  "generated_at": "2026-12-27T12:27:22.153522+00:00",
   "count": 140,
   "items": [
+    {
+      "title": "Endings and Beginnings",
+      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-27T11:54:04+00:00",
+      "image": ""
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-27T10:05:56+00:00",
+      "image": ""
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -601,22 +617,6 @@
       "category": "Models",
       "published": "2026-12-18T21:59:31+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
-    },
-    {
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-18T21:31:00+00:00",
-      "image": "https://img.youtube.com/vi/oFLKMW2BvLA/maxresdefault.jpg"
-    },
-    {
-      "title": "datasette-import-from-url 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-18T19:58:31+00:00",
-      "image": ""
     },
     {
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
