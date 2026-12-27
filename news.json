@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-26T21:15:32.689245+00:00",
+  "generated_at": "2026-12-27T03:43:58.075135+00:00",
   "count": 140,
   "items": [
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-26T21:30:32+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
+    },
     {
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -481,14 +489,6 @@
       "category": "Research",
       "published": "2026-12-21T19:26:41+00:00",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-21T18:13:37+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
