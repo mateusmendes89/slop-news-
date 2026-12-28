@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-27T19:21:09.965241+00:00",
+  "generated_at": "2026-12-28T00:28:18.038870+00:00",
   "count": 140,
   "items": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-27T22:15:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-27T19:32:22+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+    },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -467,14 +483,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
     },
     {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-21T21:35:40+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801"
-    },
-    {
       "title": "When AI can outthink us, what still makes humans special?",
       "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
       "source": "Ars Technica AI",
@@ -497,14 +505,6 @@
       "category": "Tools",
       "published": "2026-12-21T20:27:51+00:00",
       "image": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-21T20:14:47+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698"
     },
     {
       "title": "Why biologists sense an AI reckoning ahead",
