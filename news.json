@@ -1,7 +1,199 @@
 {
-  "generated_at": "2026-12-29T05:28:51.866440+00:00",
-  "count": 140,
+  "generated_at": "2026-12-29T14:20:30.526637+00:00",
+  "count": 160,
   "items": [
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-29T08:57:14-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-29T08:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-29T08:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-29T06:11:29-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "link": "https://arxiv.org/abs/2612.41482",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Penelope Chess: Two Paths to Victory",
+      "link": "https://arxiv.org/abs/2612.41516",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "link": "https://arxiv.org/abs/2612.41536",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "link": "https://arxiv.org/abs/2612.41541",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "link": "https://arxiv.org/abs/2612.41563",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "A Tractable Circuit Zoo",
+      "link": "https://arxiv.org/abs/2612.41599",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "link": "https://arxiv.org/abs/2612.41603",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "link": "https://arxiv.org/abs/2612.41617",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
+      "link": "https://arxiv.org/abs/2612.41627",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+      "link": "https://arxiv.org/abs/2612.41642",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+      "link": "https://arxiv.org/abs/2612.41656",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+      "link": "https://arxiv.org/abs/2612.41673",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "AfterSWE: What Coding Agents Leave Behind",
+      "link": "https://arxiv.org/abs/2612.41689",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "link": "https://arxiv.org/abs/2612.41708",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Narrow Neurons Mediate Broad Misalignments",
+      "link": "https://arxiv.org/abs/2612.41736",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "link": "https://arxiv.org/abs/2612.41743",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+      "link": "https://arxiv.org/abs/2612.41747",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "link": "https://arxiv.org/abs/2612.41775",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+      "link": "https://arxiv.org/abs/2612.41797",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+      "link": "https://arxiv.org/abs/2612.41831",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -235,30 +427,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840"
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-24T08:08:03-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "The night sky is not your server farm",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-24T07:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-24T05:50:37-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "source": "Simon Willison",
@@ -337,14 +505,6 @@
       "category": "Models",
       "published": "2026-12-23T16:01:07+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-23T11:07:21-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Quoting Boris Cherny",
