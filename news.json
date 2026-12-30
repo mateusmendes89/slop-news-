@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-29T21:40:50.157293+00:00",
+  "generated_at": "2026-12-30T04:26:26.270951+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Jarvis",
+      "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-30T01:28:11+00:00",
+      "image": ""
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-30T01:19:23+00:00",
+      "image": ""
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-30T00:02:26+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-29T23:23:56+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933"
+    },
     {
       "title": "Datasette video advent calendar retrospective",
       "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
@@ -17,6 +49,14 @@
       "category": "Business",
       "published": "2026-12-29T20:15:00+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-29T17:44:41-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -459,14 +499,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
     },
     {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-24T13:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review AI",
@@ -539,14 +571,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840"
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-23T16:43:29+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800"
-    },
-    {
       "title": "US AI regulations, from principles to (a lack of) actions",
       "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "source": "Ars Technica AI",
@@ -609,14 +633,6 @@
       "category": "Tools",
       "published": "2026-12-22T23:49:26+00:00",
       "image": ""
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-22T21:13:30+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -771,14 +787,6 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill"
     },
     {
-      "title": "Fetching and streaming user-provided URLs with safehttpx",
-      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-21T04:55:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
@@ -793,14 +801,6 @@
       "category": "Models",
       "published": "2026-12-21T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-20T22:50:17+00:00",
-      "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg"
     },
     {
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -1152,7 +1152,7 @@
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published": "2026-12-15T08:24:23+00:00",
-      "image": ""
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
     },
     {
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
