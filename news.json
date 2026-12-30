@@ -1,7 +1,199 @@
 {
-  "generated_at": "2026-12-30T04:26:26.270951+00:00",
+  "generated_at": "2026-12-30T13:29:02.814081+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Quoting Helen Toner",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-30T12:44:22+00:00",
+      "image": ""
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-30T08:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-30T07:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-30T06:00:48-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "link": "https://arxiv.org/abs/2612.45468",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "link": "https://arxiv.org/abs/2612.45484",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "link": "https://arxiv.org/abs/2612.45506",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "link": "https://arxiv.org/abs/2612.45519",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "link": "https://arxiv.org/abs/2612.45553",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "link": "https://arxiv.org/abs/2612.45556",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "link": "https://arxiv.org/abs/2612.45560",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "link": "https://arxiv.org/abs/2612.45601",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+      "link": "https://arxiv.org/abs/2612.45611",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+      "link": "https://arxiv.org/abs/2612.45685",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+      "link": "https://arxiv.org/abs/2612.45692",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+      "link": "https://arxiv.org/abs/2612.45710",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+      "link": "https://arxiv.org/abs/2612.45723",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Neo-Vitalist Intuitions About AI Consciousness",
+      "link": "https://arxiv.org/abs/2612.45740",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "link": "https://arxiv.org/abs/2612.45789",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+      "link": "https://arxiv.org/abs/2612.45800",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants",
+      "link": "https://arxiv.org/abs/2612.45853",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+      "link": "https://arxiv.org/abs/2612.45869",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+      "link": "https://arxiv.org/abs/2612.45872",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+      "link": "https://arxiv.org/abs/2612.45890",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2026-12-30T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
     {
       "title": "Jarvis",
       "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -123,166 +315,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-      "link": "https://arxiv.org/abs/2612.41482",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Penelope Chess: Two Paths to Victory",
-      "link": "https://arxiv.org/abs/2612.41516",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
-      "link": "https://arxiv.org/abs/2612.41536",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
-      "link": "https://arxiv.org/abs/2612.41541",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
-      "link": "https://arxiv.org/abs/2612.41563",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "A Tractable Circuit Zoo",
-      "link": "https://arxiv.org/abs/2612.41599",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
-      "link": "https://arxiv.org/abs/2612.41603",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
-      "link": "https://arxiv.org/abs/2612.41617",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "PhyloBandits: Contextual Bandits with Action-Dependent Support for Evidence-Adaptive Phylogenetic Inference",
-      "link": "https://arxiv.org/abs/2612.41627",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
-      "link": "https://arxiv.org/abs/2612.41642",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
-      "link": "https://arxiv.org/abs/2612.41656",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
-      "link": "https://arxiv.org/abs/2612.41673",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "AfterSWE: What Coding Agents Leave Behind",
-      "link": "https://arxiv.org/abs/2612.41689",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
-      "link": "https://arxiv.org/abs/2612.41708",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Narrow Neurons Mediate Broad Misalignments",
-      "link": "https://arxiv.org/abs/2612.41736",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
-      "link": "https://arxiv.org/abs/2612.41743",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
-      "link": "https://arxiv.org/abs/2612.41747",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-      "link": "https://arxiv.org/abs/2612.41775",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
-      "link": "https://arxiv.org/abs/2612.41797",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
-      "link": "https://arxiv.org/abs/2612.41831",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-29T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
@@ -337,22 +369,6 @@
       "category": "Business",
       "published": "2026-12-28T08:00:00-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "The year AI broke our faith in the written world",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-28T07:30:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "The AI race to where?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-28T07:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -457,14 +473,6 @@
       "category": "Tools",
       "published": "2026-12-25T08:57:27+00:00",
       "image": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-25T07:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -713,14 +721,6 @@
       "category": "Models",
       "published": "2026-12-21T20:29:59+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg"
-    },
-    {
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-21T20:27:51+00:00",
-      "image": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg"
     },
     {
       "title": "Why biologists sense an AI reckoning ahead",
