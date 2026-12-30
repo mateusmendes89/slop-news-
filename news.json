@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-30T13:29:02.814081+00:00",
+  "generated_at": "2026-12-30T20:59:23.269641+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-30T15:27:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
+    },
     {
       "title": "Quoting Helen Toner",
       "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
@@ -9,6 +17,14 @@
       "category": "Tools",
       "published": "2026-12-30T12:44:22+00:00",
       "image": ""
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-30T09:28:47-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -363,14 +379,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-28T08:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": "TechCrunch AI",
@@ -545,14 +553,6 @@
       "category": "Models",
       "published": "2026-12-23T18:30:32+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-23T18:12:10+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800"
     },
     {
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
