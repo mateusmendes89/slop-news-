@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-31T10:00:27.115589+00:00",
+  "generated_at": "2026-12-31T19:19:57.652535+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-31T18:30:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2026-12-31T07:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
       "link": "https://arxiv.org/abs/2612.47202",
@@ -235,6 +251,14 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
     },
     {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
+    },
+    {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch AI",
@@ -369,14 +393,6 @@
       "category": "Models",
       "published": "2026-12-28T13:00:38+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-28T10:13:10-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -537,14 +553,6 @@
       "category": "Business",
       "published": "2026-12-23T22:19:38+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-23T18:51:10+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
     },
     {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -1257,14 +1265,6 @@
       "category": "Models",
       "published": "2026-12-09T22:30:00+00:00",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-09T19:14:53+00:00",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
     },
     {
       "title": "We’re co-designing an AI research assistant for policymakers.",
