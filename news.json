@@ -1,7 +1,39 @@
 {
-  "generated_at": "2027-01-01T10:31:26.617147+00:00",
+  "generated_at": "2027-01-01T19:17:34.074970+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2027-01-01T18:00:00+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica AI",
+      "category": "Models",
+      "published": "2027-01-01T12:00:59+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2027-01-01T11:56:47-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2027-01-01T08:00:00-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "link": "https://arxiv.org/abs/2612.49216",
@@ -211,6 +243,14 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "Tools",
+      "published": "2026-12-31T00:00:00+00:00",
+      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
+    },
+    {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "source": "TechCrunch AI",
@@ -281,14 +321,6 @@
       "category": "Business",
       "published": "2026-12-30T00:02:26+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "link": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face",
-      "category": "Tools",
-      "published": "2026-12-30T00:00:00+00:00",
-      "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -369,22 +401,6 @@
       "category": "Business",
       "published": "2026-12-29T08:00:00-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-29T08:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-29T06:11:29-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -553,14 +569,6 @@
       "category": "Business",
       "published": "2026-12-24T16:01:28+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-24T15:00:00+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
     },
     {
       "title": "AI is giving people an extreme case of future shock",
@@ -1097,14 +1105,6 @@
       "category": "Tools",
       "published": "2026-12-16T00:00:00+00:00",
       "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif"
-    },
-    {
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "source": "Ars Technica AI",
-      "category": "Models",
-      "published": "2026-12-15T18:49:20+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg"
     },
     {
       "title": "A more helpful creative agent in Google Flow",
