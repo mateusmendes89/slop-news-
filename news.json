@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-31T19:19:57.652535+00:00",
+  "generated_at": "2027-01-01T01:45:40.719156+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2027-01-01T01:39:12+00:00",
+      "image": ""
+    },
+    {
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-31T23:47:39+00:00",
+      "image": ""
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2026-12-31T23:33:36+00:00",
+      "image": ""
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "published": "2026-12-31T19:27:58+00:00",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900"
+    },
     {
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
@@ -547,14 +579,6 @@
       "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "published": "2026-12-23T22:19:38+00:00",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
-    },
-    {
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
       "source": "Ars Technica AI",
@@ -643,14 +667,6 @@
       "image": ""
     },
     {
-      "title": "asgi-gzip 0.4",
-      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-22T23:49:26+00:00",
-      "image": ""
-    },
-    {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI",
@@ -689,22 +705,6 @@
       "category": "Models",
       "published": "2026-12-22T00:00:00+00:00",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "title": "Quoting Artificial Analysis",
-      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-21T23:59:32+00:00",
-      "image": ""
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-21T23:47:39+00:00",
-      "image": "https://static.simonwillison.net/static/2026/claude-audio.webp"
     },
     {
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
