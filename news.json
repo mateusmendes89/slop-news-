@@ -1,7 +1,167 @@
 {
-  "generated_at": "2027-01-01T01:45:40.719156+00:00",
+  "generated_at": "2027-01-01T10:31:26.617147+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "link": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "link": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "link": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "link": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "link": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "link": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "link": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "link": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "link": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "link": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "link": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "link": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "link": "https://arxiv.org/abs/2612.49404",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "link": "https://arxiv.org/abs/2612.49412",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "link": "https://arxiv.org/abs/2612.49421",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+      "link": "https://arxiv.org/abs/2612.49431",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "link": "https://arxiv.org/abs/2612.49496",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "link": "https://arxiv.org/abs/2612.49532",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "link": "https://arxiv.org/abs/2612.49620",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "link": "https://arxiv.org/abs/2612.49633",
+      "source": "arXiv AI",
+      "category": "Research",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
     {
       "title": "Quoting Ben Collins",
       "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
@@ -24,7 +184,7 @@
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-31T23:33:36+00:00",
-      "image": ""
+      "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -49,166 +209,6 @@
       "category": "Business",
       "published": "2026-12-31T07:00:00-05:00",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-      "link": "https://arxiv.org/abs/2612.47202",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-      "link": "https://arxiv.org/abs/2612.47203",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-      "link": "https://arxiv.org/abs/2612.47207",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Machine Studying",
-      "link": "https://arxiv.org/abs/2612.47254",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-      "link": "https://arxiv.org/abs/2612.47265",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-      "link": "https://arxiv.org/abs/2612.47277",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-      "link": "https://arxiv.org/abs/2612.47348",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
-      "link": "https://arxiv.org/abs/2612.47351",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Attention Residuals Work Better with Whole Transformer Blocks",
-      "link": "https://arxiv.org/abs/2612.47402",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
-      "link": "https://arxiv.org/abs/2612.47488",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "An engine that derives its own scientific questions",
-      "link": "https://arxiv.org/abs/2612.47516",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
-      "link": "https://arxiv.org/abs/2612.47526",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
-      "link": "https://arxiv.org/abs/2612.47560",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "A Mathematical Theory of AI Flow for Communication",
-      "link": "https://arxiv.org/abs/2612.47569",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems",
-      "link": "https://arxiv.org/abs/2612.47599",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
-      "link": "https://arxiv.org/abs/2612.47611",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Learning the dynamics of clinical trajectories during hospitalization",
-      "link": "https://arxiv.org/abs/2612.47620",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
-      "link": "https://arxiv.org/abs/2612.47670",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "Disagreement Is Enough: Training Cascade Routers Without Labels or Frontier Calls",
-      "link": "https://arxiv.org/abs/2612.47695",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
-      "link": "https://arxiv.org/abs/2612.47713",
-      "source": "arXiv AI",
-      "category": "Research",
-      "published": "2026-12-31T05:00:00+00:00",
-      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
