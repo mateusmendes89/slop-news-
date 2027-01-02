@@ -1,7 +1,15 @@
 {
-  "generated_at": "2027-01-01T19:17:34.074970+00:00",
+  "generated_at": "2027-01-02T01:46:42.530149+00:00",
   "count": 160,
   "items": [
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "category": "Tools",
+      "published": "2027-01-01T23:58:18+00:00",
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp"
+    },
     {
       "title": "How to regain control of your feed if you’re sticking with social media",
       "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
@@ -9,6 +17,14 @@
       "category": "Business",
       "published": "2027-01-01T18:00:00+00:00",
       "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "category": "Business",
+      "published": "2027-01-01T16:08:31-05:00",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -395,14 +411,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge AI",
-      "category": "Business",
-      "published": "2026-12-29T08:00:00-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
@@ -664,14 +672,6 @@
       "source": "Simon Willison",
       "category": "Tools",
       "published": "2026-12-22T23:57:20+00:00",
-      "image": ""
-    },
-    {
-      "title": "llm-anthropic 0.32",
-      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "source": "Simon Willison",
-      "category": "Tools",
-      "published": "2026-12-22T23:53:09+00:00",
       "image": ""
     },
     {
